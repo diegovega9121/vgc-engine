@@ -11,7 +11,7 @@ from unittest import mock
 from pathlib import Path
 
 from tools.replay_stats import (PROFILE_KEYS, Resolver, infer_regulation, load_profile, load_team, main, mark, metrics,
-                                propose_profile, render_md, run, wl)
+                                propose_profile, render_md, repo_path, run, wl)
 from vgc_engine.battle import BattleEngine
 
 FIXTURES = Path(__file__).parent / "fixtures" / "replays"
@@ -122,6 +122,10 @@ class ReplayStatsTests(unittest.TestCase):
         self.assertEqual(draft["game_type"], {"battle": "doubles", "brought": 6, "picked": 4})
         self.assertEqual(sorted(draft), sorted(["schema_version", *PROFILE_KEYS]))
         self.assertTrue(notes)
+
+    def test_repo_path_is_absolute_when_drives_differ(self):
+        with mock.patch("tools.replay_stats.os.path.relpath", side_effect=ValueError("different mounts")):
+            self.assertEqual(repo_path(str(self.tmp)), self.tmp.as_posix())
 
     def test_regulation_is_inferred_from_most_common_prefix(self):
         profiles = self.write_profile(regulation_id="REG_M_B", showdown_format="gen9championsvgc2026regmb")

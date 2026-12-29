@@ -738,7 +738,10 @@ ROOT = Path(__file__).resolve().parents[1]
 
 def repo_path(rel: str) -> str:
     """Las rutas del perfil son relativas a la raiz del repo; se expresan relativas al cwd."""
-    return Path(os.path.relpath(ROOT / rel)).as_posix()
+    try:
+        return Path(os.path.relpath(ROOT / rel)).as_posix()
+    except ValueError:   # Windows: the path and the cwd are on different drives
+        return (ROOT / rel).as_posix()
 
 
 def run(player: str, profile: dict, dirs: list[str] | None = None, tz: int = -5, since: str | None = None,
