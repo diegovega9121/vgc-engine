@@ -1,0 +1,65 @@
+{
+  "schema_version": 1,
+  "regulation_id": "REG_M_D",
+  "name": "Pokémon Champions Regulation M-D",
+  "allowed_dexes": ["Pokémon Champions M-C roster", "M-D additions"],
+  "valid_from": "2026-12-02T02:00:00Z",
+  "valid_to": "2027-03-03T01:59:00Z",
+  "allow_restricted_legendaries": false,
+  "allow_paradox": true,
+  "max_restricted_count": 0,
+  "allow_megas": true,
+  "max_mega_count": 1,
+  "restricted_pokemon": [],
+  "paradox_pokemon": [],
+  "banned_pokemon": [],
+  "banned_items": [],
+  "banned_moves": {
+    "Politoed": ["Pound"],
+    "Archaludon": ["Mirror Coat", "Metal Burst"]
+  },
+  "move_power_overrides": {
+    "Slash": 80,
+    "Snipe Shot": 85,
+    "Meteor Assault": 170
+  },
+  "move_accuracy_overrides": {
+    "Rock Slide": 95,
+    "Screech": 100,
+    "Steel Wing": 100,
+    "Metal Sound": 100,
+    "Frost Breath": 100
+  },
+  "move_pp_overrides": {
+    "Wish": 8,
+    "Strength Sap": 8,
+    "Electro Shot": 12
+  },
+  "catalogs": {
+    "roster": "data/catalogs/reg_m_d/reg-m-d-pkm-list.md",
+    "movesets": ["data/catalogs/reg_m_d/reg-m-d-movesets.md", "data/catalogs/reg_m_c/reg-m-c-movesets.md", "data/catalogs/reg_m_b/reg-m-b-movesets.md"],
+    "items": "data/catalogs/reg_m_d/item-list.md",
+    "moveset_cache": ".reg-m-d-serebii-cache.json"
+  },
+  "data_sources": {
+    "regulation_rules": "https://champions-news.pokemon-home.com/en/page/878.html",
+    "balance_patch": "https://champions-news.pokemon-home.com/en/page/877.html",
+    "eligible_items": "https://web-view.app.pokemonchampions.jp/battle/pages/events/rs179440087330payxlf/en/item.html",
+    "regulation_changes": "https://gamewith.ai/pokemon-champions/en/articles/regulation-md",
+    "roster": "https://www.serebii.net/pokemonchampions/rankedbattle/regulationm-d.shtml",
+    "movesets": "https://www.serebii.net/pokedex-champions/",
+    "meta_teams_index": "https://metavgc.com/teams/featured/regulation-md",
+    "meta_teams_marker": "M-D"
+  },
+  "scraper": {
+    "profile": "gamewith_regulation_delta",
+    "base_regulation": "REG_M_C",
+    "expected_counts": {
+      "mega_pokemon": 6,
+      "standard_pokemon": 26,
+      "items": 12,
+      "abilities": 13,
+      "moves": 0
+    }
+  }
+}

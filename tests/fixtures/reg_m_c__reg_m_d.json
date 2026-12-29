@@ -1,0 +1,134 @@
+{
+ "_doc": "Diferencias REG_M_C -> REG_M_D tras cargar ambas regulaciones. V = versión del juego, R = regulación. Regenerar el bloque diff con `python -X utf8 -m tests.test_regulation_crossdiff`; clasificar cada cambio nuevo.",
+ "classification": {
+  "roster_added": "R: reg-m-d/README.md (lista oficial)",
+  "items_added": "R: reg-m-d/README.md (lista oficial de 178 objetos)",
+  "moves_added": "R: 10 movimientos nuevos (reg-m-d/README.md)",
+  "movepool_added": "V: ampliaciones del parche 1.3.0 (reg-m-d/README.md)",
+  "move_changes": {
+   "Frost Breath": "V: parche 1.3.0 (reg-m-d/reg-m-d-balance-changes.md; mod champions de pokemon-showdown@4d52ec0)",
+   "Metal Sound": "V: parche 1.3.0 (reg-m-d/reg-m-d-balance-changes.md; mod champions de pokemon-showdown@4d52ec0)",
+   "Rock Slide": "V: parche 1.3.0 (reg-m-d/reg-m-d-balance-changes.md; mod champions de pokemon-showdown@4d52ec0)",
+   "Screech": "V: parche 1.3.0 (reg-m-d/reg-m-d-balance-changes.md; mod champions de pokemon-showdown@4d52ec0)",
+   "Steel Wing": "V: parche 1.3.0 (reg-m-d/reg-m-d-balance-changes.md; mod champions de pokemon-showdown@4d52ec0)",
+   "Hard Press": "dato: el catálogo Serebii de M-C la lista con potencia 0 (variable); misma regla de potencia variable en ambas"
+  }
+ },
+ "diff": {
+  "roster_added": [
+   "Cobalion",
+   "Cryogonal",
+   "Dondozo",
+   "Flamigo",
+   "Flygon",
+   "Grafaiai",
+   "Greninja (Battle Bond)",
+   "Grumpig",
+   "Heatran",
+   "Kecleon",
+   "Latias",
+   "Latios",
+   "Mega Heatran",
+   "Mega Latias",
+   "Mega Latios",
+   "Mega Tatsugiri (Curly Form)",
+   "Mega Tatsugiri (Droopy Form)",
+   "Mega Tatsugiri (Stretchy Form)",
+   "Porygon-Z",
+   "Regice",
+   "Regidrago",
+   "Regieleki",
+   "Regigigas",
+   "Regirock",
+   "Registeel",
+   "Seviper",
+   "Tatsugiri (Curly Form)",
+   "Tatsugiri (Droopy Form)",
+   "Tatsugiri (Stretchy Form)",
+   "Terrakion",
+   "Virizion",
+   "Zangoose"
+  ],
+  "roster_removed": [],
+  "roster_changed": [],
+  "items_added": [
+   "adrenalineorb",
+   "assaultvest",
+   "choiceband",
+   "choicespecs",
+   "flameorb",
+   "heatranite",
+   "latiasite",
+   "latiosite",
+   "mirrorherb",
+   "tatsugirinite",
+   "toxicorb",
+   "weaknesspolicy"
+  ],
+  "items_removed": [],
+  "moves_added": [
+   "Conversion",
+   "Conversion 2",
+   "Crush Grip",
+   "Doodle",
+   "Dragon Energy",
+   "Luster Purge",
+   "Magma Storm",
+   "Mist Ball",
+   "Order Up",
+   "Thunder Cage"
+  ],
+  "moves_removed": [],
+  "movepool_added": {
+   "Play Rough": 7,
+   "Psych Up": 34,
+   "Roost": 3,
+   "Slack Off": 2,
+   "Tailwind": 1,
+   "Wonder Room": 1
+  },
+  "movepool_removed": {},
+  "move_changes": {
+   "Frost Breath": {
+    "accuracy": [
+     90.0,
+     100.0
+    ]
+   },
+   "Hard Press": {
+    "power": [
+     0,
+     100
+    ]
+   },
+   "Metal Sound": {
+    "accuracy": [
+     85.0,
+     100.0
+    ]
+   },
+   "Rock Slide": {
+    "accuracy": [
+     90.0,
+     95.0
+    ],
+    "secondary_chance": [
+     30,
+     20
+    ]
+   },
+   "Screech": {
+    "accuracy": [
+     85.0,
+     100.0
+    ]
+   },
+   "Steel Wing": {
+    "accuracy": [
+     90.0,
+     100.0
+    ]
+   }
+  }
+ }
+}

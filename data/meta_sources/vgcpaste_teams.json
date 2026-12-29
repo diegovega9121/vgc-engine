@@ -1,0 +1,11 @@
+{
+  "spreadsheet_url": "https://docs.google.com/spreadsheets/d/1axlwmzPA49rYkqXh7zHvAtSP-TKbM0ijGYBPRflLSWw/edit",
+  "spreadsheet_id": "1axlwmzPA49rYkqXh7zHvAtSP-TKbM0ijGYBPRflLSWw",
+  "regulations": {
+    "REG_M_C": {
+      "sheet_name": "Champions M-C",
+      "gid": "2001945654",
+      "output": "reg-m-c/teams-meta/vgcpaste-teams.json"
+    }
+  }
+}

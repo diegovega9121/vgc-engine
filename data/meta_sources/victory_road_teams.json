@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "source": "Victory Road Replica Teams",
+  "regulations": {
+    "REG_M_A": {
+      "index_url": "https://victoryroad.pro/champions-replica-m-a/",
+      "output": "reg-m-a/teams-meta/victory-road-teams.json"
+    },
+    "REG_M_B": {
+      "index_url": "https://victoryroad.pro/champions-replica/",
+      "output": "reg-m-b/teams-meta/victory-road-teams.json"
+    },
+    "REG_M_C": {
+      "index_url": "https://victoryroad.pro/vr-sep26-2/",
+      "output": "reg-m-c/teams-meta/victory-road-teams.json"
+    }
+  }
+}

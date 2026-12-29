@@ -1,0 +1,304 @@
+{
+ "schema_version": 1,
+ "teams": [
+  {
+   "team_id": "T01",
+   "team_description": "Team 03",
+   "creator": "Player 06",
+   "pokepaste_url": "https://example.com/09",
+   "evs_available": true,
+   "paste_extracted": "Extracted",
+   "replica_status": "✔",
+   "replica_code": "",
+   "date_shared": "10 Sep 2026",
+   "tournament_event": "-",
+   "rank": "",
+   "source_url": "https://example.com/10",
+   "report_video": "-",
+   "other_links": "-",
+   "owner": "Player 06",
+   "pokemon_text": "Charizard-Mega-Y",
+   "paste_details": [
+    {
+     "name": "Floette-Eternal ( F )",
+     "item": "Floettite",
+     "ability": "Flower Veil",
+     "level": 50,
+     "evs": "32 HP / 10 Def / 5 SpA / 19 Spe",
+     "stat_points": {
+      "hp": 32,
+      "def": 10,
+      "spa": 5,
+      "spe": 19
+     },
+     "nature": "Modest",
+     "tera_type": "",
+     "moves": [
+      "Dazzling Gleam",
+      "Draining Kiss",
+      "Calm Mind",
+      "Protect"
+     ]
+    },
+    {
+     "name": "Incineroar",
+     "item": "Sitrus Berry",
+     "ability": "Intimidate",
+     "level": 50,
+     "evs": "32 HP / 18 Def / 10 SpD / 6 Spe",
+     "stat_points": {
+      "hp": 32,
+      "def": 18,
+      "spd": 10,
+      "spe": 6
+     },
+     "nature": "Careful",
+     "tera_type": "",
+     "moves": [
+      "Flare Blitz",
+      "Darkest Lariat",
+      "Parting Shot",
+      "Fake Out"
+     ]
+    },
+    {
+     "name": "Rillaboom",
+     "item": "Occa Berry",
+     "ability": "Grassy Surge",
+     "level": 50,
+     "evs": "32 HP / 10 Def / 24 SpD",
+     "stat_points": {
+      "hp": 32,
+      "def": 10,
+      "spd": 24
+     },
+     "nature": "Impish",
+     "tera_type": "",
+     "moves": [
+      "Grassy Glide",
+      "U-turn",
+      "Wood Hammer",
+      "Fake Out"
+     ]
+    },
+    {
+     "name": "Bellibolt",
+     "item": "Leftovers",
+     "ability": "Electromorphosis",
+     "level": 50,
+     "evs": "32 HP / 7 SpA / 27 SpD",
+     "stat_points": {
+      "hp": 32,
+      "spa": 7,
+      "spd": 27
+     },
+     "nature": "Modest",
+     "tera_type": "",
+     "moves": [
+      "Parabolic Charge",
+      "Thunderbolt",
+      "Soak",
+      "Protect"
+     ]
+    },
+    {
+     "name": "Garchomp",
+     "item": "Choice Scarf",
+     "ability": "Rough Skin",
+     "level": 50,
+     "evs": "2 HP / 32 Atk / 32 Spe",
+     "stat_points": {
+      "hp": 2,
+      "atk": 32,
+      "spe": 32
+     },
+     "nature": "Jolly",
+     "tera_type": "",
+     "moves": [
+      "Stomping Tantrum",
+      "Rock Slide",
+      "Dragon Claw",
+      "Crunch"
+     ]
+    },
+    {
+     "name": "Charizard",
+     "item": "Charizardite Y",
+     "ability": "Blaze",
+     "level": 50,
+     "evs": "6 HP / 15 Def / 21 SpA / 24 Spe",
+     "stat_points": {
+      "hp": 6,
+      "def": 15,
+      "spa": 21,
+      "spe": 24
+     },
+     "nature": "Modest",
+     "tera_type": "",
+     "moves": [
+      "Heat Wave",
+      "Weather Ball",
+      "Ancient Power",
+      "Protect"
+     ]
+    }
+   ],
+   "paste_error": ""
+  },
+  {
+   "team_id": "T02",
+   "team_description": "Team 04",
+   "creator": "Player 07",
+   "pokepaste_url": "https://example.com/11",
+   "evs_available": true,
+   "paste_extracted": "Owner's",
+   "replica_status": "✔",
+   "replica_code": "",
+   "date_shared": "10 Sep 2026",
+   "tournament_event": "Event 04",
+   "rank": "Champion",
+   "source_url": "https://example.com/12",
+   "report_video": "https://example.com/13",
+   "other_links": "https://example.com/14",
+   "owner": "Player 08",
+   "pokemon_text": "Salamence-Mega",
+   "paste_details": [
+    {
+     "name": "Salamence-Mega",
+     "item": "Salamencite",
+     "ability": "Aerilate",
+     "level": 50,
+     "evs": "1 HP / 21 Atk / 15 SpA / 29 Spe",
+     "stat_points": {
+      "hp": 1,
+      "atk": 21,
+      "spa": 15,
+      "spe": 29
+     },
+     "nature": "Naive",
+     "tera_type": "",
+     "moves": [
+      "Hyper Voice",
+      "Double-Edge",
+      "Tailwind",
+      "Protect"
+     ]
+    },
+    {
+     "name": "Rillaboom",
+     "item": "Sitrus Berry",
+     "ability": "Grassy Surge",
+     "level": 50,
+     "evs": "18 HP / 25 Atk / 5 Def / 10 SpD / 8 Spe",
+     "stat_points": {
+      "hp": 18,
+      "atk": 25,
+      "def": 5,
+      "spd": 10,
+      "spe": 8
+     },
+     "nature": "Adamant",
+     "tera_type": "",
+     "moves": [
+      "Wood Hammer",
+      "Grassy Glide",
+      "U-turn",
+      "Fake Out"
+     ]
+    },
+    {
+     "name": "Sneasler",
+     "item": "Grassy Seed",
+     "ability": "Unburden",
+     "level": 50,
+     "evs": "16 HP / 20 Atk / 30 Spe",
+     "stat_points": {
+      "hp": 16,
+      "atk": 20,
+      "spe": 30
+     },
+     "nature": "Adamant",
+     "tera_type": "",
+     "moves": [
+      "Dire Claw",
+      "Close Combat",
+      "Fake Out",
+      "Protect"
+     ]
+    },
+    {
+     "name": "Arcanine-Hisui",
+     "item": "Focus Sash",
+     "ability": "Rock Head",
+     "level": 50,
+     "evs": "2 HP / 32 Atk / 32 Spe",
+     "stat_points": {
+      "hp": 2,
+      "atk": 32,
+      "spe": 32
+     },
+     "nature": "Jolly",
+     "tera_type": "",
+     "moves": [
+      "Flare Blitz",
+      "Head Smash",
+      "Extreme Speed",
+      "Protect"
+     ]
+    },
+    {
+     "name": "Kingambit",
+     "item": "Chople Berry",
+     "ability": "Defiant",
+     "level": 50,
+     "evs": "32 HP / 25 Atk / 2 Def / 6 SpD / 1 Spe",
+     "stat_points": {
+      "hp": 32,
+      "atk": 25,
+      "def": 2,
+      "spd": 6,
+      "spe": 1
+     },
+     "nature": "Adamant",
+     "tera_type": "",
+     "moves": [
+      "Kowtow Cleave",
+      "Iron Head",
+      "Low Kick",
+      "Sucker Punch"
+     ]
+    },
+    {
+     "name": "Basculegion ( M )",
+     "item": "Mystic Water",
+     "ability": "Adaptability",
+     "level": 50,
+     "evs": "4 HP / 23 Atk / 13 Def / 26 Spe",
+     "stat_points": {
+      "hp": 4,
+      "atk": 23,
+      "def": 13,
+      "spe": 26
+     },
+     "nature": "Adamant",
+     "tera_type": "",
+     "moves": [
+      "Wave Crash",
+      "Last Respects",
+      "Aqua Jet",
+      "Protect"
+     ]
+    }
+   ],
+   "paste_error": ""
+  }
+ ],
+ "regulation_id": "REG_M_C",
+ "source": {
+  "name": "VGCPastes Repository",
+  "spreadsheet_url": "https://example.com/15",
+  "sheet_name": "Champions M-C",
+  "gid": "2001945654",
+  "retrieved_at": "2026-09-21T22:24:14+00:00"
+ }
+}

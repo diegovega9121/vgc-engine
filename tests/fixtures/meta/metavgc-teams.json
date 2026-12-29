@@ -1,0 +1,222 @@
+{
+ "schema_version": 1,
+ "regulation_id": "REG_M_C",
+ "source": {
+  "name": "MetaVGC",
+  "index_url": "https://example.com/01",
+  "robots_url": "https://example.com/02",
+  "regulation_marker": "M-C",
+  "retrieved_at": "2026-09-10T03:25:36+00:00",
+  "notice": "Supplementary public source. A page is retained with an explicit provider marker or local catalog-compatibility evidence; local regulation catalogs remain authoritative."
+ },
+ "discovered_pages": 10,
+ "skipped_pages": 1,
+ "teams": [
+  {
+   "source_url": "https://example.com/03",
+   "title": "Team 01",
+   "event": "Event 01",
+   "placing": 1,
+   "player": "Player 01",
+   "members": [
+    {
+     "source_name": "Basculegion",
+     "mega": false,
+     "ability": "Adaptability",
+     "item": "Choice Scarf",
+     "nature": "Jolly",
+     "moves": [
+      "Aqua Jet",
+      "Last Respects",
+      "Wave Crash",
+      "Flip Turn"
+     ],
+     "raw_description": "Ability: Adaptability | Item: Choice Scarf | Nature: Jolly | Moves: Aqua Jet, Last Respects, Wave Crash, Flip Turn",
+     "pokemon": "Basculegion (Male)"
+    },
+    {
+     "source_name": "Farigiraf",
+     "mega": false,
+     "ability": "Armor Tail",
+     "item": "Sitrus Berry",
+     "nature": "Modest",
+     "moves": [
+      "Psychic",
+      "Imprison",
+      "Trick Room",
+      "Helping Hand"
+     ],
+     "raw_description": "Ability: Armor Tail | Item: Sitrus Berry | Nature: Modest | Moves: Psychic, Imprison, Trick Room, Helping Hand",
+     "pokemon": "Farigiraf"
+    },
+    {
+     "source_name": "Blaziken",
+     "mega": false,
+     "ability": "Speed Boost",
+     "item": "Life Orb",
+     "nature": "Rash",
+     "moves": [
+      "Aura Sphere",
+      "Rock Slide",
+      "Protect",
+      "Heat Wave"
+     ],
+     "raw_description": "Ability: Speed Boost | Item: Life Orb | Nature: Rash | Moves: Aura Sphere, Rock Slide, Protect, Heat Wave",
+     "pokemon": "Blaziken"
+    },
+    {
+     "source_name": "Whimsicott",
+     "mega": false,
+     "ability": "Prankster",
+     "item": "Focus Sash",
+     "nature": "Timid",
+     "moves": [
+      "Dazzling Gleam",
+      "Tailwind",
+      "Fake Tears",
+      "Protect"
+     ],
+     "raw_description": "Ability: Prankster | Item: Focus Sash | Nature: Timid | Moves: Dazzling Gleam, Tailwind, Fake Tears, Protect",
+     "pokemon": "Whimsicott"
+    },
+    {
+     "source_name": "Mega Floette Mega",
+     "mega": true,
+     "ability": "Flower Veil",
+     "item": "Floettite",
+     "nature": "Timid",
+     "moves": [
+      "Moonblast",
+      "Dazzling Gleam",
+      "Protect",
+      "Light of Ruin"
+     ],
+     "raw_description": "Mega Evolution | Ability: Flower Veil | Item: Floettite | Nature: Timid | Moves: Moonblast, Dazzling Gleam, Protect, Light of Ruin",
+     "pokemon": "Mega Floette (Eternal Flower)"
+    },
+    {
+     "source_name": "Mega Salamence Mega",
+     "mega": true,
+     "ability": "Aerilate",
+     "item": "Salamencite",
+     "nature": "Timid",
+     "moves": [
+      "Hyper Voice",
+      "Tailwind",
+      "Draco Meteor",
+      "Protect"
+     ],
+     "raw_description": "Mega Evolution | Ability: Aerilate | Item: Salamencite | Nature: Timid | Moves: Hyper Voice, Tailwind, Draco Meteor, Protect",
+     "pokemon": "Mega Salamence"
+    }
+   ],
+   "validation_warnings": [
+    "Mega Floette (Eternal Flower): ability not in roster data: Flower Veil"
+   ],
+   "regulation_evidence": "local roster, move and item catalogs compatible; provider marker absent"
+  },
+  {
+   "source_url": "https://example.com/04",
+   "title": "Team 02",
+   "event": "Event 02",
+   "placing": 1,
+   "player": "Player 02",
+   "members": [
+    {
+     "source_name": "Mega Blastoise Mega",
+     "mega": true,
+     "ability": "Mega Launcher",
+     "item": "Blastoisinite",
+     "nature": "Quiet",
+     "moves": [
+      "Water Spout",
+      "Aura Sphere",
+      "Dark Pulse",
+      "Fake Out"
+     ],
+     "raw_description": "Mega Evolution | Ability: Mega Launcher | Item: Blastoisinite | Nature: Quiet | Moves: Water Spout, Aura Sphere, Dark Pulse, Fake Out",
+     "pokemon": "Mega Blastoise"
+    },
+    {
+     "source_name": "Mega Golisopod Mega",
+     "mega": true,
+     "ability": "Emergency Exit",
+     "item": "Golisopite",
+     "nature": "Adamant",
+     "moves": [
+      "Leech Life",
+      "Swords Dance",
+      "Iron Head",
+      "Close Combat"
+     ],
+     "raw_description": "Mega Evolution | Ability: Emergency Exit | Item: Golisopite | Nature: Adamant | Moves: Leech Life, Swords Dance, Iron Head, Close Combat",
+     "pokemon": "Mega Golisopod"
+    },
+    {
+     "source_name": "Torkoal",
+     "mega": false,
+     "ability": "Drought",
+     "item": "Charcoal",
+     "nature": "Modest",
+     "moves": [
+      "Eruption",
+      "Weather Ball",
+      "Solar Beam",
+      "Protect"
+     ],
+     "raw_description": "Ability: Drought | Item: Charcoal | Nature: Modest | Moves: Eruption, Weather Ball, Solar Beam, Protect",
+     "pokemon": "Torkoal"
+    },
+    {
+     "source_name": "Farigiraf",
+     "mega": false,
+     "ability": "Armor Tail",
+     "item": "Sitrus Berry",
+     "nature": "Bold",
+     "moves": [
+      "Twin Beam",
+      "Helping Hand",
+      "Thunderbolt",
+      "Trick Room"
+     ],
+     "raw_description": "Ability: Armor Tail | Item: Sitrus Berry | Nature: Bold | Moves: Twin Beam, Helping Hand, Thunderbolt, Trick Room",
+     "pokemon": "Farigiraf"
+    },
+    {
+     "source_name": "Basculegion",
+     "mega": false,
+     "ability": "Adaptability",
+     "item": "Life Orb",
+     "nature": "Adamant",
+     "moves": [
+      "Wave Crash",
+      "Last Respects",
+      "Protect",
+      "Aqua Jet"
+     ],
+     "raw_description": "Ability: Adaptability | Item: Life Orb | Nature: Adamant | Moves: Wave Crash, Last Respects, Protect, Aqua Jet",
+     "pokemon": "Basculegion (Male)"
+    },
+    {
+     "source_name": "Sylveon",
+     "mega": false,
+     "ability": "Pixilate",
+     "item": "Fairy Feather",
+     "nature": "Modest",
+     "moves": [
+      "Hyper Voice",
+      "Quick Attack",
+      "Hyper Beam",
+      "Detect"
+     ],
+     "raw_description": "Ability: Pixilate | Item: Fairy Feather | Nature: Modest | Moves: Hyper Voice, Quick Attack, Hyper Beam, Detect",
+     "pokemon": "Sylveon"
+    }
+   ],
+   "validation_warnings": [
+    "Mega Golisopod: ability not in roster data: Emergency Exit"
+   ],
+   "regulation_evidence": "provider regulation marker"
+  }
+ ]
+}

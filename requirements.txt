@@ -1,0 +1,10 @@
+# Requires Python >= 3.10 (PEP 604 `X | None` unions, PEP 585 subscripted generics)
+
+# Runtime adapters -- vgc_engine/ itself is stdlib-only
+mcp[cli]>=1.2,<2
+pydantic>=2,<3
+requests
+beautifulsoup4
+
+# Test runner documented in CLAUDE.md; no test module imports pytest directly
+pytest

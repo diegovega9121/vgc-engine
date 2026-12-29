@@ -1,0 +1,205 @@
+|j|☆rival11
+|j|☆player
+
+|t:|1790865031
+|gametype|doubles
+|player|p1|rival11|1|1183
+|player|p2|player|1|1241
+|gen|9
+|tier|[Gen 9 Champions] VGC 2026 Reg M-C
+|rated|
+|rule|Species Clause: Limit one of each Pokémon
+|rule|Item Clause: Limit 1 of each item
+|clearpoke
+|poke|p1|Salamence, L50, F|
+|poke|p1|Rillaboom, L50, F|
+|poke|p1|Raichu, L50, M|
+|poke|p1|Zoroark-Hisui, L50, F|
+|poke|p1|Kingambit, L50, F|
+|poke|p1|Farigiraf, L50, F|
+|poke|p2|Indeedee-F, L50, F|
+|poke|p2|Gardevoir, L50, M|
+|poke|p2|Archaludon, L50, M|
+|poke|p2|Pelipper, L50, M|
+|poke|p2|Swampert, L50, F|
+|poke|p2|Incineroar, L50, F|
+|teampreview|4
+|uhtml|otsrequest|<button name="send" value="/acceptopenteamsheets" class="button" style="margin-right: 10px;"><strong>Accept Open Team Sheets</strong></button><button name="send" value="/rejectopenteamsheets" class="button" style="margin-top: 10px"><strong>Deny Open Team Sheets</strong></button>
+|inactive|Battle timer is ON: inactive players will automatically lose when time's up. (requested by rival11)
+|inactive|Time left: 90 sec this turn | 420 sec total | 90 sec grace
+|
+|t:|1790865058
+|teamsize|p1|4
+|teamsize|p2|4
+|start
+|uhtmlchange|otsrequest|
+|switch|p1a: Raichu|Raichu, L50, M|100/100
+|switch|p1b: Kingambit|Kingambit, L50, F|100/100
+|switch|p2a: Indeedee|Indeedee-F, L50, F|177/177
+|switch|p2b: Gardevoir|Gardevoir, L50, M|145/145
+|-ability|p2b: Gardevoir|Lightning Rod|Trace|[from] ability: Trace|[of] p1a: Raichu
+|-fieldstart|move: Psychic Terrain|[from] ability: Psychic Surge|[of] p2a: Indeedee
+|-enditem|p2a: Indeedee|Psychic Seed
+|-boost|p2a: Indeedee|spd|1|[from] item: Psychic Seed
+|turn|1
+|inactive|Time left: 55 sec this turn | 420 sec total
+|inactive|rival11 has 30 seconds left.
+|inactive|rival11 has 20 seconds left.
+|inactive|rival11 has 15 seconds left.
+|inactive|rival11 has 10 seconds left.
+|
+|t:|1790865108
+|switch|p1b: Rillaboom|Rillaboom, L50, F|100/100
+|-fieldstart|move: Grassy Terrain|[from] ability: Grassy Surge|[of] p1b: Rillaboom
+|detailschange|p1a: Raichu|Raichu-Mega-Y, L50, M
+|-mega|p1a: Raichu|Raichu|Raichunite Y
+|detailschange|p2b: Gardevoir|Gardevoir-Mega, L50, M
+|-mega|p2b: Gardevoir|Gardevoir|Gardevoirite
+|move|p1a: Raichu|Fake Out|p2b: Gardevoir
+|-damage|p2b: Gardevoir|121/145
+|move|p2a: Indeedee|Follow Me|p2a: Indeedee
+|-singleturn|p2a: Indeedee|move: Follow Me
+|cant|p2b: Gardevoir|flinch
+|
+|-heal|p2b: Gardevoir|130/145|[from] Grassy Terrain
+|upkeep
+|turn|2
+|inactive|Time left: 55 sec this turn | 405 sec total
+|
+|t:|1790865124
+|move|p2b: Gardevoir|Protect|p2b: Gardevoir
+|-singleturn|p2b: Gardevoir|Protect
+|move|p1b: Rillaboom|Fake Out|p2a: Indeedee
+|-damage|p2a: Indeedee|151/177
+|move|p1a: Raichu|Zap Cannon|p2b: Gardevoir
+|-activate|p2b: Gardevoir|move: Protect
+|cant|p2a: Indeedee|flinch
+|
+|-heal|p2b: Gardevoir|139/145|[from] Grassy Terrain
+|-heal|p2a: Indeedee|162/177|[from] Grassy Terrain
+|upkeep
+|turn|3
+|inactive|Time left: 55 sec this turn | 390 sec total
+|
+|t:|1790865144
+|move|p1a: Raichu|Protect|p1a: Raichu
+|-singleturn|p1a: Raichu|Protect
+|move|p2a: Indeedee|Follow Me|p2a: Indeedee
+|-singleturn|p2a: Indeedee|move: Follow Me
+|move|p2b: Gardevoir|Mystical Fire|p1a: Raichu
+|-activate|p1a: Raichu|move: Protect
+|move|p1b: Rillaboom|Wood Hammer|p2a: Indeedee
+|-damage|p2a: Indeedee|0 fnt
+|faint|p2a: Indeedee
+|-damage|p1b: Rillaboom|74/100|[from] Recoil
+|
+|-heal|p2b: Gardevoir|145/145|[from] Grassy Terrain
+|-heal|p1b: Rillaboom|80/100|[from] Grassy Terrain
+|upkeep
+|inactive|Time left: 55 sec this turn | 380 sec total
+|
+|t:|1790865161
+|switch|p2a: Pelipper|Pelipper, L50, M|137/137
+|-weather|RainDance|[from] ability: Drizzle|[of] p2a: Pelipper
+|turn|4
+|inactive|Time left: 55 sec this turn | 365 sec total
+|
+|t:|1790865169
+|move|p1a: Raichu|Zap Cannon|p2a: Pelipper
+|-supereffective|p2a: Pelipper|2
+|-enditem|p2a: Pelipper|Focus Sash
+|-damage|p2a: Pelipper|1/137
+|-status|p2a: Pelipper|par
+|move|p2b: Gardevoir|Hyper Voice|p1b: Rillaboom|[spread] p1a,p1b
+|-damage|p1a: Raichu|31/100
+|-damage|p1b: Rillaboom|27/100
+|move|p1b: Rillaboom|Wood Hammer|p2b: Gardevoir
+|-damage|p2b: Gardevoir|0 fnt
+|faint|p2b: Gardevoir
+|-damage|p1b: Rillaboom|4/100|[from] Recoil
+|move|p2a: Pelipper|Weather Ball|p1a: Raichu
+|-damage|p1a: Raichu|0 fnt
+|faint|p1a: Raichu
+|
+|-weather|RainDance|[upkeep]
+|-heal|p1b: Rillaboom|10/100|[from] Grassy Terrain
+|upkeep
+|inactive|Time left: 55 sec this turn | 360 sec total
+|
+|t:|1790865194
+|switch|p1a: Kingambit|Kingambit, L50, F|100/100
+|switch|p2b: Archaludon|Archaludon, L50, M|197/197
+|turn|5
+|inactive|Time left: 55 sec this turn | 345 sec total
+|
+|t:|1790865211
+|move|p1b: Rillaboom|Grassy Glide|p2a: Pelipper
+|-damage|p2a: Pelipper|0 fnt
+|faint|p2a: Pelipper
+|move|p1a: Kingambit|Will-O-Wisp|p2b: Archaludon
+|-status|p2b: Archaludon|brn
+|move|p2b: Archaludon|Electro Shot||[still]
+|-prepare|p2b: Archaludon|Electro Shot
+|-boost|p2b: Archaludon|spa|1
+|-anim|p2b: Archaludon|Electro Shot|p1a: Kingambit
+|-enditem|p1a: Kingambit|Focus Sash
+|-damage|p1a: Kingambit|1/100
+|replace|p1a: Zoroark|Zoroark-Hisui, L50, F
+|-end|p1a: Zoroark|Illusion
+|
+|-weather|RainDance|[upkeep]
+|-heal|p1a: Zoroark|6/100|[from] Grassy Terrain
+|-heal|p1b: Rillaboom|15/100|[from] Grassy Terrain
+|-damage|p2b: Archaludon|185/197 brn|[from] brn
+|-fieldend|move: Grassy Terrain
+|upkeep
+|turn|6
+|inactive|Time left: 55 sec this turn | 330 sec total
+|
+|t:|1790865234
+|switch|p1a: Kingambit|Kingambit, L50, F|100/100
+|move|p2b: Archaludon|Electro Shot||[still]
+|-prepare|p2b: Archaludon|Electro Shot
+|-boost|p2b: Archaludon|spa|1
+|-anim|p2b: Archaludon|Electro Shot|p1b: Rillaboom
+|-resisted|p1b: Rillaboom|1
+|-damage|p1b: Rillaboom|0 fnt
+|faint|p1b: Rillaboom
+|
+|-weather|RainDance|[upkeep]
+|-heal|p2b: Archaludon|197/197 brn|[from] item: Leftovers
+|-damage|p2b: Archaludon|185/197 brn|[from] brn
+|upkeep
+|
+|t:|1790865245
+|switch|p1b: Zoroark|Zoroark-Hisui, L50, F|6/100
+|turn|7
+|inactive|Time left: 55 sec this turn | 315 sec total
+|
+|t:|1790865254
+|move|p1b: Zoroark|Flamethrower|p2b: Archaludon
+|-damage|p2b: Archaludon|151/197 brn
+|-ability|p2b: Archaludon|Stamina|boost
+|-boost|p2b: Archaludon|def|1
+|move|p2b: Archaludon|Aura Sphere|p1a: Kingambit
+|-supereffective|p1a: Kingambit|2
+|-enditem|p1a: Kingambit|Chople Berry|[eat]
+|-enditem|p1a: Kingambit|Chople Berry|[weaken]
+|-damage|p1a: Kingambit|1/100
+|move|p1a: Kingambit|Kowtow Cleave|p2b: Archaludon
+|-damage|p2b: Archaludon|105/197 brn
+|-ability|p2b: Archaludon|Stamina|boost
+|-boost|p2b: Archaludon|def|1
+|
+|-weather|RainDance|[upkeep]
+|-heal|p2b: Archaludon|117/197 brn|[from] item: Leftovers
+|-damage|p2b: Archaludon|105/197 brn|[from] brn
+|upkeep
+|turn|8
+|inactive|Time left: 55 sec this turn | 310 sec total
+|-message|rival11 forfeited.
+|
+|win|player
+|raw|rival11's rating: 1183 → <strong>1162</strong><br />(-21 for losing)
+|raw|player's rating: 1241 → <strong>1262</strong><br />(+21 for winning)
+|l|☆rival11

@@ -1,0 +1,12 @@
+{
+  "schema_version": 1,
+  "regulation_id": "REG_M_C",
+  "showdown_format": "gen9championsvgc2026regmc",
+  "folder": "reg-m-c",
+  "replay_dirs": ["reg-m-c/replays", "reg-m-c/equipos"],
+  "teams_dir": "reg-m-c/equipos",
+  "meta_dir": "reg-m-c/teams-meta",
+  "findings_doc": "reg-m-c/HALLAZGOS.md",
+  "game_type": {"battle": "doubles", "brought": 6, "picked": 4},
+  "transformation": "mega"
+}

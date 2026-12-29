@@ -1,0 +1,51 @@
+{
+ "schema_version": 1,
+ "regulation_id": "REG_M_C",
+ "retrieved_at": "2026-09-28T16:31:38+00:00",
+ "notice": "Published top-cut team composition; linked sheets may contain more detail.",
+ "events": [
+  {
+   "event": "Event 03",
+   "event_date": "2026-09-26/2026-09-27",
+   "source_url": "https://example.com/05",
+   "teams": [
+    {
+     "result_and_player": "1st Player 03 (10-1)",
+     "pokemon": [
+      "Charizard-Mega-Y",
+      "Garchomp-Mega-Z",
+      "Archaludon",
+      "Pelipper",
+      "Grimmsnarl",
+      "Venusaur"
+     ],
+     "team_sheet_url": "https://example.com/06"
+    },
+    {
+     "result_and_player": "2nd Player 04 (9-2)",
+     "pokemon": [
+      "Floette-Mega",
+      "Salamence-Mega",
+      "Kingambit",
+      "Basculegion",
+      "Rillaboom",
+      "Sneasler"
+     ],
+     "team_sheet_url": "https://example.com/07"
+    },
+    {
+     "result_and_player": "Top 4 Player 05 (9-2)",
+     "pokemon": [
+      "Garchomp-Mega",
+      "Floette-Mega",
+      "Sneasler",
+      "Incineroar",
+      "Rillaboom",
+      "Kingambit"
+     ],
+     "team_sheet_url": "https://example.com/08"
+    }
+   ]
+  }
+ ]
+}

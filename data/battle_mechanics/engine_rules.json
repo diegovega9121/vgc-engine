@@ -1,0 +1,457 @@
+{
+  "schema_version": 1,
+  "notice": "Declarative effects that the damage engine can resolve from a move's baseline metadata. Rules are ordered by priority and never determine regulation legality.",
+  "unmodeled_effects": [
+    {"name": "Order Up", "side": "move", "moves": ["Order Up"], "reason": "with a commanding Tatsugiri in the user's mouth, raises a stat by form (Curly Atk, Droopy Def, Stretchy Spe)"},
+    {"name": "Magma Storm", "side": "move", "moves": ["Magma Storm"], "reason": "traps the target and deals 1/8 max HP at the end of each turn for 4-5 turns"},
+    {"name": "Thunder Cage", "side": "move", "moves": ["Thunder Cage"], "reason": "traps the target and deals 1/8 max HP at the end of each turn for 4-5 turns"},
+    {"name": "Mist Ball", "side": "move", "moves": ["Mist Ball"], "reason": "50% chance to lower the target's Sp. Atk by 1"},
+    {"name": "Luster Purge", "side": "move", "moves": ["Luster Purge"], "reason": "50% chance to lower the target's Sp. Def by 1"},
+    {"name": "Conversion", "side": "move", "moves": ["Conversion"], "reason": "changes the user's type to the type of its first move"},
+    {"name": "Conversion 2", "side": "move", "moves": ["Conversion 2"], "reason": "changes the user's type to resist the target's last move"},
+    {"name": "Doodle", "side": "move", "moves": ["Doodle"], "reason": "the user and its ally copy the target's Ability"},
+    {"name": "Flame Orb", "side": "attacker", "items": ["Flame Orb"], "reason": "burns the holder at the end of its first turn (end of turn is not modeled); declare attacker_status='brn' once burned"},
+    {"name": "Toxic Orb", "side": "attacker", "items": ["Toxic Orb"], "reason": "badly poisons the holder at the end of its first turn (end of turn is not modeled); declare attacker_status='tox' once poisoned"},
+    {"name": "Mirror Herb", "side": "attacker", "items": ["Mirror Herb"], "reason": "copies an opponent's stat boosts once; declare the copied stages"},
+    {"name": "Friend Guard", "side": "field", "partial": true, "abilities": ["Friend Guard"], "reason": "field_abilities does not say which side holds it; pass defender_ally_abilities"},
+    {"name": "Tera Shell", "side": "defender", "abilities": ["Tera Shell"], "reason": "full-HP type resistance is not modeled"},
+    {"name": "Thermal Exchange", "side": "defender", "partial": true, "abilities": ["Thermal Exchange"], "match": {"types": ["Fire"]}, "reason": "burn immunity is not modeled (the engine does not apply burn); the +1 Attack after Fire damage is applied"},
+    {"name": "Wonder Guard", "side": "defender", "abilities": ["Wonder Guard"], "reason": "conditional damage immunity is not modeled"},
+    {"name": "Protosynthesis", "side": "attacker", "abilities": ["Protosynthesis"], "reason": "highest-stat boost and activation state are not modeled"},
+    {"name": "Protosynthesis", "side": "defender", "abilities": ["Protosynthesis"], "reason": "highest-stat boost and activation state are not modeled"},
+    {"name": "Quark Drive", "side": "attacker", "abilities": ["Quark Drive"], "reason": "highest-stat boost and activation state are not modeled"},
+    {"name": "Quark Drive", "side": "defender", "abilities": ["Quark Drive"], "reason": "highest-stat boost and activation state are not modeled"},
+    {"name": "Brine", "side": "move", "moves": ["Brine"], "reason": "target-HP-dependent base power is not modeled"},
+    {"name": "Disguise", "side": "defender", "abilities": ["Disguise"], "reason": "the first hit is not blocked (1/8 max HP chip instead)"},
+    {"name": "Forecast", "side": "attacker", "abilities": ["Forecast", "Mimicry"], "reason": "weather/terrain type change is not modeled"},
+    {"name": "Forecast", "side": "defender", "abilities": ["Forecast", "Mimicry"], "reason": "weather/terrain type change is not modeled"},
+    {"name": "Imposter", "side": "attacker", "abilities": ["Imposter"], "reason": "Transform is not modeled; pass the copied Pokemon"},
+    {"name": "Imposter", "side": "defender", "abilities": ["Imposter"], "reason": "Transform is not modeled; pass the copied Pokemon"},
+    {"name": "Protean", "side": "attacker", "abilities": ["Protean", "Libero"], "reason": "STAB on the move's type after the type change is not modeled"},
+    {"name": "Analytic", "side": "attacker", "abilities": ["Analytic"], "reason": "x1.3 when moving last is not modeled"},
+    {"name": "Stakeout", "side": "attacker", "abilities": ["Stakeout"], "reason": "x2 against a target that just switched in is not modeled"},
+    {"name": "Rivalry", "side": "attacker", "abilities": ["Rivalry"], "reason": "gender-dependent power is not modeled"},
+    {"name": "Hunger Switch", "side": "attacker", "abilities": ["Hunger Switch"], "match": {"moves": ["Aura Wheel"]}, "reason": "Aura Wheel type by form (Hangry = Dark) is not modeled"},
+    {"name": "Quick Draw", "side": "attacker", "scope": "speed", "abilities": ["Quick Draw"], "reason": "30% chance to move first is not modeled"}
+  ],
+  "code_abilities": ["Adaptability", "Grass Pelt", "Guts", "Skill Link", "Stamina", "Weak Armor"],
+  "out_of_calc_abilities": {
+    "session": ["Aftermath", "Illusion", "Anger Point", "Berserk", "Cheek Pouch", "Contrary", "Cud Chew", "Curious Medicine", "Cursed Body", "Cute Charm", "Effect Spore", "Electromorphosis", "Flame Body", "Gluttony", "Gooey", "Harvest", "Healer", "Hospitality", "Hydration", "Ice Body", "Innards Out", "Justified", "Liquid Ooze", "Magic Bounce", "Magician", "Moody", "Moxie", "Mummy", "Natural Cure", "Opportunist", "Pickpocket", "Pickup", "Piercing Drill", "Poison Heal", "Poison Point", "Poison Touch", "Rain Dish", "Rattled", "Receiver", "Regenerator", "Rock Head", "Rough Skin", "Sand Spit", "Screen Cleaner", "Seed Sower", "Shadow Tag", "Shed Skin", "Speed Boost", "Spicy Spray", "Stalwart", "Stance Change", "Static", "Steadfast", "Stench", "Sticky Hold", "Suction Cups", "Supersweet Syrup", "Symbiosis", "Synchronize", "Telepathy", "Toxic Debris", "Trace", "Unseen Fist", "Wandering Spirit", "Zero to Hero"],
+    "none": ["Anticipation", "Water Veil", "Aroma Veil", "Corrosion", "Early Bird", "Flower Veil", "Forewarn", "Frisk", "Good as Gold", "Illuminate", "Immunity", "Insomnia", "Keen Eye", "Leaf Guard", "Limber", "Magic Guard", "Magma Armor", "Overcoat", "Pressure", "Run Away", "Sweet Veil", "Tangled Feet", "Vital Spirit"]
+  },
+  "ability_move_rules": [
+    {
+      "abilities": ["Normalize"],
+      "priority": 10,
+      "match": {},
+      "set_type": "Normal",
+      "power_multiplier": 1.2
+    },
+    {
+      "abilities": ["Aerilate", "Aerialate"],
+      "priority": 20,
+      "match": {"type": "Normal"},
+      "excluded_move_ids": ["judgment", "multiattack", "naturalgift", "revelationdance", "technoblast", "terrainpulse", "weatherball"],
+      "set_type": "Flying",
+      "power_multiplier": 1.2
+    },
+    {
+      "abilities": ["Pixilate"],
+      "priority": 20,
+      "match": {"type": "Normal"},
+      "excluded_move_ids": ["judgment", "multiattack", "naturalgift", "revelationdance", "technoblast", "terrainpulse", "weatherball"],
+      "set_type": "Fairy",
+      "power_multiplier": 1.2
+    },
+    {
+      "abilities": ["Refrigerate"],
+      "priority": 20,
+      "match": {"type": "Normal"},
+      "excluded_move_ids": ["judgment", "multiattack", "naturalgift", "revelationdance", "technoblast", "terrainpulse", "weatherball"],
+      "set_type": "Ice",
+      "power_multiplier": 1.2
+    },
+    {
+      "abilities": ["Galvanize"],
+      "priority": 20,
+      "match": {"type": "Normal"},
+      "excluded_move_ids": ["judgment", "multiattack", "naturalgift", "revelationdance", "technoblast", "terrainpulse", "weatherball"],
+      "set_type": "Electric",
+      "power_multiplier": 1.2
+    },
+    {
+      "abilities": ["Dragonize"],
+      "priority": 20,
+      "match": {"type": "Normal"},
+      "excluded_move_ids": ["judgment", "multiattack", "naturalgift", "revelationdance", "technoblast", "terrainpulse", "weatherball"],
+      "set_type": "Dragon",
+      "power_multiplier": 1.2
+    },
+    {
+      "abilities": ["Liquid Voice"],
+      "priority": 30,
+      "match": {"flag": "sound"},
+      "set_type": "Water"
+    }
+  ],
+  "ability_weather_rules": [
+    {
+      "abilities": ["Mega Sol"],
+      "priority": 10,
+      "set_weather": "sun"
+    }
+  ],
+  "entry_weather_rules": [
+    {"abilities": ["Drizzle"], "priority": 10, "weather": "rain", "duration": 5, "duration_items": [{"items": ["Damp Rock"], "duration": 8}]},
+    {"abilities": ["Drought"], "priority": 10, "weather": "sun", "duration": 5, "duration_items": [{"items": ["Heat Rock"], "duration": 8}]},
+    {"abilities": ["Sand Stream"], "priority": 10, "weather": "sand", "duration": 5, "duration_items": [{"items": ["Smooth Rock"], "duration": 8}]},
+    {"abilities": ["Snow Warning"], "priority": 10, "weather": "snow", "duration": 5, "duration_items": [{"items": ["Icy Rock"], "duration": 8}]}
+  ],
+  "entry_stat_drop_rules": [
+    {"abilities": ["Intimidate"], "stat": "atk", "stages": 1, "target": "opponents", "name": "Intimidate"}
+  ],
+  "weather_defense_rules": [
+    {"name": "sand_rock_special_defense", "weather": "sand", "defender_type": "Rock", "category": "Special", "stat": "spd", "multiplier": 1.5},
+    {"name": "snow_ice_defense", "weather": "snow", "defender_type": "Ice", "category": "Physical", "stat": "def", "multiplier": 1.5}
+  ],
+  "entry_terrain_rules": [
+    {"abilities": ["Electric Surge"], "terrain": "electric", "duration": 5, "duration_items": [{"items": ["Terrain Extender"], "duration": 8}]},
+    {"abilities": ["Grassy Surge"], "terrain": "grassy", "duration": 5, "duration_items": [{"items": ["Terrain Extender"], "duration": 8}]},
+    {"abilities": ["Misty Surge"], "terrain": "misty", "duration": 5, "duration_items": [{"items": ["Terrain Extender"], "duration": 8}]},
+    {"abilities": ["Psychic Surge"], "terrain": "psychic", "duration": 5, "duration_items": [{"items": ["Terrain Extender"], "duration": 8}]}
+  ],
+  "grounding_rules": {"ungrounded_types": ["Flying"], "ungrounded_abilities": ["Levitate", "Eelevate"], "ungrounded_items": ["Air Balloon"]},
+  "terrain_move_rules": [
+    {"move_ids": ["expandingforce"], "terrain": "psychic", "requires_attacker_grounded": true, "power_multiplier": 1.5, "target": "allAdjacentFoes", "name": "expanding_force_terrain"},
+    {"move_ids": ["risingvoltage"], "terrain": "electric", "requires_defender_grounded": true, "power_multiplier": 2, "name": "rising_voltage_grounded_target"},
+    {"move_ids": ["mistyexplosion"], "terrain": "misty", "requires_attacker_grounded": true, "power_multiplier": 1.5, "name": "misty_explosion_grounded_user"}
+  ],
+  "terrain_type_boost_rules": [
+    {"terrain": "electric", "type": "Electric", "multiplier": 1.3},
+    {"terrain": "grassy", "type": "Grass", "multiplier": 1.3},
+    {"terrain": "psychic", "type": "Psychic", "multiplier": 1.3}
+  ],
+  "terrain_damage_reduction_rules": [
+    {"terrain": "grassy", "move_ids": ["earthquake", "bulldoze", "magnitude"], "multiplier": 0.5},
+    {"terrain": "misty", "type": "Dragon", "multiplier": 0.5}
+  ],
+  "spread_damage_multiplier": 0.75,
+  "terrain_priority_block_rules": [
+    {"terrain": "psychic", "minimum_priority": 1, "requires_target_grounded": true, "includes_allies": false}
+  ],
+  "accuracy_rules": {
+    "always_hit_abilities": ["No Guard"],
+    "weather_always_hit_moves": {"rain": ["Hurricane", "Thunder"], "snow": ["Blizzard"]},
+    "weather_fixed_accuracy_moves": {"sun": {"Hurricane": 50, "Thunder": 50}},
+    "ability_multipliers": [
+      {"abilities": ["Compound Eyes"], "multiplier": 1.3},
+      {"abilities": ["Hustle"], "category": "Physical", "multiplier": 0.8},
+      {"abilities": ["Sand Veil"], "side": "defender", "weather": "sand", "multiplier": 0.8},
+      {"abilities": ["Snow Cloak"], "side": "defender", "weather": "snow", "multiplier": 0.8}
+    ]
+  },
+  "speed_rules": {
+    "weather_abilities": {"Swift Swim": "rain", "Chlorophyll": "sun", "Sand Rush": "sand", "Slush Rush": "snow"},
+    "unburden_ability": "Unburden", "tailwind_multiplier": 2, "paralysis_multiplier": 0.5,
+    "item_multipliers": {"Choice Scarf": 1.5, "Iron Ball": 0.5},
+    "terrain_abilities": {"Surge Surfer": "electric"},
+    "status_abilities": {"Quick Feet": 1.5},
+    "timed_halving_abilities": {"Slow Start": 0.5},
+    "last_in_bracket_abilities": ["Stall"]
+  },
+  "seed_rules": [
+    {"item": "Psychic Seed", "terrain": "psychic", "stat": "spd", "stages": 1},
+    {"item": "Grassy Seed", "terrain": "grassy", "stat": "def", "stages": 1},
+    {"item": "Electric Seed", "terrain": "electric", "stat": "def", "stages": 1},
+    {"item": "Misty Seed", "terrain": "misty", "stat": "spd", "stages": 1}
+  ],
+  "healing_berry_rules": [{"item": "Sitrus Berry", "hp_threshold": 0.5, "heal_fraction": 0.25}],
+  "stage_restoration_item_rules": [{"item": "White Herb", "restore_negative_stages": true}],
+  "hit_consumed_item_rules": [{"item": "Air Balloon", "requires_damage": true}],
+  "on_hit_stage_rules": [
+    {"move_ids": ["icywind", "electroweb", "bulldoze"], "target_stage_changes": {"spe": -1}},
+    {"move_ids": ["snarl", "strugglebug", "mysticalfire"], "target_stage_changes": {"spa": -1}},
+    {"move_ids": ["partingshot"], "target_stage_changes": {"atk": -1, "spa": -1}}
+  ],
+  "self_stage_drop_rules": [
+    {"move_ids": ["dracometeor", "overheat"], "stage_changes": {"spa": -2}},
+    {"move_ids": ["closecombat", "armorcannon"], "stage_changes": {"def": -1, "spd": -1}}
+  ],
+  "move_action_rules": [
+    {"move_ids": ["partingshot"], "effect": "pivot_after_target_stat_drop", "name": "parting_shot_pivot"},
+    {"move_ids": ["mistyexplosion"], "effect": "self_faint", "blocked_by_abilities": ["Damp"], "name": "misty_explosion_self_faint"}
+  ],
+  "stat_drop_ability_rules": [
+    {"abilities": ["Clear Body", "White Smoke", "Full Metal Body"], "effect": "immune"},
+    {"abilities": ["Hyper Cutter"], "effect": "immune", "stats": ["atk"]},
+    {"abilities": ["Big Pecks"], "effect": "immune", "stats": ["def"]},
+    {"abilities": ["Inner Focus", "Own Tempo", "Oblivious", "Scrappy"], "effect": "immune", "trigger": "Intimidate"},
+    {"abilities": ["Guard Dog"], "effect": "boost_instead", "trigger": "Intimidate", "stat": "atk", "stages": 1},
+    {"abilities": ["Mirror Armor"], "effect": "reflect"},
+    {"abilities": ["Defiant"], "effect": "react", "stat": "atk", "stages": 2},
+    {"abilities": ["Competitive"], "effect": "react", "stat": "spa", "stages": 2}
+  ],
+  "support_damage_rules": [{"name": "helping_hand", "multiplier": 1.5}],
+  "move_stat_rules": [
+    {
+      "move_ids": ["bodypress"],
+      "offensive_stat": "def"
+    }
+  ],
+  "self_boost_rules": [
+  ],
+  "charge_move_rules": [
+    {"name": "air_charge", "move_ids": ["bounce", "fly"], "charge_boost": {}, "skip_charge_weather": [], "skip_charge_items": ["Power Herb"], "invulnerability": "air", "hit_while_charging": {"gust": 2, "hurricane": 1, "skyuppercut": 1, "smackdown": 1, "thousandarrows": 1, "thunder": 1, "twister": 2}, "interrupt_on_hit": ["smackdown", "thousandarrows"]},
+    {"name": "dig_charge", "move_ids": ["dig"], "charge_boost": {}, "skip_charge_weather": [], "skip_charge_items": ["Power Herb"], "invulnerability": "underground", "hit_while_charging": {"earthquake": 2, "magnitude": 2}},
+    {"name": "dive_charge", "move_ids": ["dive"], "charge_boost": {}, "skip_charge_weather": [], "skip_charge_items": ["Power Herb"], "invulnerability": "underwater", "hit_while_charging": {"surf": 2, "whirlpool": 2}},
+    {"name": "electro_shot_charge", "move_ids": ["electroshot"], "charge_boost": {"spa": 1}, "skip_charge_weather": ["rain", "primordialsea"], "skip_charge_items": ["Power Herb"], "weather_blockers": ["Utility Umbrella"], "field_weather_suppressors": ["Cloud Nine", "Air Lock"], "sheer_force_boost": true},
+    {"name": "meteor_beam_charge", "move_ids": ["meteorbeam"], "charge_boost": {"spa": 1}, "skip_charge_weather": [], "skip_charge_items": ["Power Herb"], "weather_blockers": [], "field_weather_suppressors": []},
+    {"name": "phantom_force_charge", "move_ids": ["phantomforce"], "charge_boost": {}, "skip_charge_weather": [], "skip_charge_items": ["Power Herb"], "invulnerability": "shadow", "hit_while_charging": {}},
+    {"name": "sky_attack_charge", "move_ids": ["skyattack"], "charge_boost": {}, "skip_charge_weather": [], "skip_charge_items": ["Power Herb"]},
+    {"name": "solar_move_charge", "move_ids": ["solarbeam", "solarblade"], "charge_boost": {}, "skip_charge_weather": ["sun"], "skip_charge_items": ["Power Herb"], "weather_blockers": ["Utility Umbrella"], "field_weather_suppressors": ["Cloud Nine", "Air Lock"], "weather_power": {"rain": 0.5, "primordialsea": 0.5, "sand": 0.5, "snow": 0.5}}
+  ],
+  "item_damage_rules": [
+    {"items": ["Occa Berry"], "priority": 10, "match": {"type": "Fire", "requires_super_effective": true}, "damage_multiplier": 0.5},
+    {"items": ["Passho Berry"], "priority": 10, "match": {"type": "Water", "requires_super_effective": true}, "damage_multiplier": 0.5},
+    {"items": ["Wacan Berry"], "priority": 10, "match": {"type": "Electric", "requires_super_effective": true}, "damage_multiplier": 0.5},
+    {"items": ["Rindo Berry"], "priority": 10, "match": {"type": "Grass", "requires_super_effective": true}, "damage_multiplier": 0.5},
+    {"items": ["Yache Berry"], "priority": 10, "match": {"type": "Ice", "requires_super_effective": true}, "damage_multiplier": 0.5},
+    {"items": ["Chople Berry"], "priority": 10, "match": {"type": "Fighting", "requires_super_effective": true}, "damage_multiplier": 0.5},
+    {"items": ["Kebia Berry"], "priority": 10, "match": {"type": "Poison", "requires_super_effective": true}, "damage_multiplier": 0.5},
+    {"items": ["Shuca Berry"], "priority": 10, "match": {"type": "Ground", "requires_super_effective": true}, "damage_multiplier": 0.5},
+    {"items": ["Coba Berry"], "priority": 10, "match": {"type": "Flying", "requires_super_effective": true}, "damage_multiplier": 0.5},
+    {"items": ["Payapa Berry"], "priority": 10, "match": {"type": "Psychic", "requires_super_effective": true}, "damage_multiplier": 0.5},
+    {"items": ["Tanga Berry"], "priority": 10, "match": {"type": "Bug", "requires_super_effective": true}, "damage_multiplier": 0.5},
+    {"items": ["Charti Berry"], "priority": 10, "match": {"type": "Rock", "requires_super_effective": true}, "damage_multiplier": 0.5},
+    {"items": ["Kasib Berry"], "priority": 10, "match": {"type": "Ghost", "requires_super_effective": true}, "damage_multiplier": 0.5},
+    {"items": ["Haban Berry"], "priority": 10, "match": {"type": "Dragon", "requires_super_effective": true}, "damage_multiplier": 0.5},
+    {"items": ["Colbur Berry"], "priority": 10, "match": {"type": "Dark", "requires_super_effective": true}, "damage_multiplier": 0.5},
+    {"items": ["Babiri Berry"], "priority": 10, "match": {"type": "Steel", "requires_super_effective": true}, "damage_multiplier": 0.5},
+    {"items": ["Roseli Berry"], "priority": 10, "match": {"type": "Fairy", "requires_super_effective": true}, "damage_multiplier": 0.5},
+    {"items": ["Chilan Berry"], "priority": 10, "match": {"type": "Normal"}, "damage_multiplier": 0.5}
+  ],
+  "defender_ability_rules": [
+    {"abilities": ["Heatproof"], "stage": "attack", "priority": 20, "match": {"type": "Fire"}, "damage_multiplier": 0.5},
+    {"abilities": ["Purifying Salt"], "stage": "attack", "priority": 20, "match": {"type": "Ghost"}, "damage_multiplier": 0.5},
+    {"abilities": ["Thick Fat"], "stage": "attack", "priority": 20, "match": {"types": ["Fire", "Ice"]}, "damage_multiplier": 0.5},
+    {"abilities": ["Multiscale", "Shadow Shield"], "priority": 20, "match": {"requires_full_hp": true}, "damage_multiplier": 0.5},
+    {"abilities": ["Filter", "Solid Rock", "Prism Armor"], "priority": 20, "match": {"requires_super_effective": true}, "damage_multiplier": 0.75},
+    {"abilities": ["Fluffy"], "priority": 20, "match": {"flag": "contact"}, "damage_multiplier": 0.5},
+    {"abilities": ["Fluffy"], "priority": 21, "match": {"type": "Fire"}, "damage_multiplier": 2.0},
+    {"abilities": ["Ice Scales"], "priority": 20, "match": {"category": "Special"}, "damage_multiplier": 0.5},
+    {"abilities": ["Dry Skin"], "stage": "base_power", "priority": 20, "match": {"type": "Fire"}, "damage_multiplier": 1.25},
+    {"abilities": ["Punk Rock"], "priority": 20, "match": {"flag": "sound"}, "damage_multiplier": 0.5},
+    {"abilities": ["Aura Guard"], "priority": 20, "match": {"flag": "contact"}, "damage_multiplier": 0.5},
+    {"abilities": ["Thermal Exchange"], "priority": 10, "match": {"type": "Fire"}, "on_hit_stage_changes": {"atk": 1}},
+    {"abilities": ["Water Compaction"], "priority": 10, "match": {"type": "Water"}, "on_hit_stage_changes": {"def": 2}, "requires_damage": true},
+    {"abilities": ["Lightning Rod"], "priority": 5, "match": {"type": "Electric"}, "damage_multiplier": 0.0, "on_hit_stage_changes": {"spa": 1}, "redirects_single_target": true},
+    {"abilities": ["Storm Drain"], "priority": 5, "match": {"type": "Water"}, "damage_multiplier": 0.0, "on_hit_stage_changes": {"spa": 1}, "redirects_single_target": true},
+    {"abilities": ["Water Absorb"], "priority": 5, "match": {"type": "Water"}, "damage_multiplier": 0.0},
+    {"abilities": ["Volt Absorb"], "priority": 5, "match": {"type": "Electric"}, "damage_multiplier": 0.0},
+    {"abilities": ["Motor Drive"], "priority": 5, "match": {"type": "Electric"}, "damage_multiplier": 0.0, "on_hit_stage_changes": {"spe": 1}},
+    {"abilities": ["Earth Eater"], "priority": 5, "match": {"type": "Ground"}, "damage_multiplier": 0.0},
+    {"abilities": ["Sap Sipper"], "priority": 5, "match": {"type": "Grass"}, "damage_multiplier": 0.0, "on_hit_stage_changes": {"atk": 1}},
+    {"abilities": ["Flash Fire"], "priority": 5, "match": {"type": "Fire"}, "damage_multiplier": 0.0, "sets_volatile": "flash_fire"},
+    {"abilities": ["Bulletproof"], "priority": 5, "match": {"flag": "bullet"}, "damage_multiplier": 0.0},
+    {"abilities": ["Soundproof"], "priority": 5, "match": {"flag": "sound"}, "damage_multiplier": 0.0},
+    {"abilities": ["Water Bubble"], "stage": "attack", "priority": 20, "match": {"type": "Fire"}, "damage_multiplier": 0.5}
+  ],
+  "defender_stat_rules": [
+    {"abilities": ["Fur Coat"], "stats": ["def"], "multiplier": 2.0},
+    {"abilities": ["Marvel Scale"], "stats": ["def"], "match": {"requires_status": true}, "multiplier": 1.5}
+  ],
+  "weather_suppression_rules": [{"abilities": ["Cloud Nine", "Air Lock"]}],
+  "entry_boost_rules": [
+    {"abilities": ["Special Order"], "effect": "self_boost", "boosts": {"spa": 1}},
+    {"abilities": ["Download"], "effect": "download", "when_defense_not_higher": {"spa": 1}, "otherwise": {"atk": 1}, "note": "Showdown: sum of all foes' Def vs SpD (stages included); Def >= SpD raises SpA"},
+    {"abilities": ["Costar"], "effect": "copy_ally_stages"},
+    {"abilities": ["Commander"], "effect": "commander", "ally_species": ["Dondozo"], "ally_boosts": {"atk": 2, "def": 2, "spa": 2, "spd": 2, "spe": 2}, "note": "the commanding Pokemon cannot act or be targeted; leaving the field is not modeled"}
+  ],
+  "on_hit_type_change_rules": [{"abilities": ["Color Change"]}],
+  "hit_reaction_item_rules": [
+    {"items": ["Weakness Policy"], "requires_super_effective": true, "boosts": {"atk": 2, "spa": 2}, "consumed": true}
+  ],
+  "intimidate_reaction_item_rules": [
+    {"items": ["Adrenaline Orb"], "trigger": "Intimidate", "boosts": {"spe": 1}, "consumed": true}
+  ],
+  "choice_lock_items": ["Choice Band", "Choice Specs", "Choice Scarf"],
+  "set_warning_rules": [
+    {"items": ["Assault Vest"], "forbid_category": "Status", "message": "Assault Vest prevents the holder from using status moves"},
+    {"items": ["Choice Band", "Choice Specs", "Choice Scarf"], "forbid_move_ids": ["protect", "detect", "spikyshield", "kingsshield", "banefulbunker", "silktrap", "burningbulwark", "obstruct"], "message": "a Choice item locks the holder into Protect once it is used"}
+  ],
+  "on_ko_boost_rules": [{"abilities": ["Battle Bond"], "boosts": {"atk": 1, "spa": 1, "spe": 1}, "once_per_battle": true}],
+  "volatile_stat_rules": [
+    {"name": "Flash Fire", "volatile": "flash_fire", "stats": ["atk", "spa"], "match": {"type": "Fire"}, "multiplier": 1.5, "note": "Fire Boost state; patch 1.3.0 keeps it after Mega Evolution"}
+  ],
+  "item_stat_rules": [
+    {"items": ["Choice Band"], "side": "attacker", "stats": ["atk"], "multiplier": 1.5},
+    {"items": ["Choice Specs"], "side": "attacker", "stats": ["spa"], "multiplier": 1.5},
+    {"items": ["Assault Vest"], "side": "defender", "stats": ["spd"], "multiplier": 1.5}
+  ],
+  "critical_immunity_rules": [{"abilities": ["Shell Armor", "Battle Armor"]}],
+  "critical_on_poison_rules": [{"abilities": ["Merciless"]}],
+  "stage_ignoring_rules": [{"abilities": ["Unaware"]}],
+  "item_ignoring_rules": [{"abilities": ["Klutz"]}],
+  "berry_blocking_rules": [{"abilities": ["Unnerve"]}],
+  "berry_doubling_rules": [{"abilities": ["Ripen"]}],
+  "weight_ability_rules": [{"abilities": ["Heavy Metal"], "multiplier": 2.0}, {"abilities": ["Light Metal"], "multiplier": 0.5}],
+  "flag_removal_rules": [{"abilities": ["Long Reach"], "flags": ["contact"]}],
+  "attacker_ability_damage_rules": [
+    {"name": "Tough Claws", "abilities": ["Tough Claws"], "match": {"flag": "contact"}, "multiplier": 1.3},
+    {"name": "Toxic Boost", "abilities": ["Toxic Boost"], "match": {"category": "Physical", "attacker_status": ["psn", "tox"]}, "multiplier": 2.0, "source": "Champions value (Showdown mod champions; mainline is x1.5)"},
+    {"name": "Mega Launcher", "abilities": ["Mega Launcher"], "match": {"flag": "pulse"}, "multiplier": 1.5},
+    {"name": "Technician", "abilities": ["Technician"], "match": {"max_base_power": 60}, "multiplier": 1.5},
+    {"name": "Sharpness", "abilities": ["Sharpness"], "match": {"flag": "slicing"}, "multiplier": 1.5},
+    {"name": "Sheer Force", "abilities": ["Sheer Force"], "match": {"has_secondary": true}, "multiplier": 1.3},
+    {"name": "Punk Rock", "abilities": ["Punk Rock"], "match": {"flag": "sound"}, "multiplier": 1.3},
+    {"name": "Sniper", "stage": "final", "abilities": ["Sniper"], "match": {"critical": true}, "multiplier": 1.5},
+    {"name": "Steely Spirit", "match": {"type": "Steel", "ally_ability": "Steely Spirit"}, "multiplier": 1.5},
+    {"name": "Iron Fist", "abilities": ["Iron Fist"], "match": {"flag": "punch"}, "multiplier": 1.2},
+    {"name": "Strong Jaw", "abilities": ["Strong Jaw"], "match": {"flag": "bite"}, "multiplier": 1.5},
+    {"name": "Reckless", "abilities": ["Reckless"], "match": {"recoil": true}, "multiplier": 1.2},
+    {"name": "Water Bubble", "stage": "attack", "abilities": ["Water Bubble"], "match": {"type": "Water"}, "multiplier": 2.0},
+    {"name": "Sand Force", "abilities": ["Sand Force"], "match": {"types": ["Ground", "Rock", "Steel"], "weather": ["sand"]}, "multiplier": 1.3},
+    {"name": "Blaze", "stage": "attack", "abilities": ["Blaze"], "match": {"type": "Fire", "max_hp_fraction": 0.3334}, "multiplier": 1.5},
+    {"name": "Overgrow", "stage": "attack", "abilities": ["Overgrow"], "match": {"type": "Grass", "max_hp_fraction": 0.3334}, "multiplier": 1.5},
+    {"name": "Torrent", "stage": "attack", "abilities": ["Torrent"], "match": {"type": "Water", "max_hp_fraction": 0.3334}, "multiplier": 1.5},
+    {"name": "Swarm", "stage": "attack", "abilities": ["Swarm"], "match": {"type": "Bug", "max_hp_fraction": 0.3334}, "multiplier": 1.5},
+    {"name": "Supreme Overlord", "abilities": ["Supreme Overlord"], "match": {"per_fainted_ally": 0.1, "max_allies": 5}, "multiplier": 1.0}
+  ],
+  "critical_rate_rules": {
+    "source": "comunitaria: pokemon-showdown@4d52ec0 sim/battle-actions.ts (gen9, sin override champions)",
+    "stage_chances": ["1/24", "1/8", "1/2", "1"],
+    "ability_stages": [{"abilities": ["Super Luck"], "stage": 1}],
+    "item_stages": [{"items": ["Scope Lens", "Razor Claw"], "stage": 1}]
+  },
+  "secondary_chance_rules": [
+    {"side": "attacker", "abilities": ["Serene Grace"], "multiplier": 2},
+    {"side": "attacker", "abilities": ["Sheer Force"], "multiplier": 0},
+    {"side": "defender", "abilities": ["Shield Dust"], "multiplier": 0},
+    {"side": "defender", "items": ["Covert Cloak"], "multiplier": 0},
+    {"side": "defender", "abilities": ["Inner Focus"], "effects": ["flinch"], "multiplier": 0}
+  ],
+  "status_chance_rules": {
+    "source": "comunitaria: pokemon-showdown@4d52ec0 data/mods/champions/conditions.ts",
+    "full_paralysis": "1/8",
+    "sleep_turns": [2, 3, 3],
+    "freeze_thaw_per_turn": "1/4",
+    "freeze_max_turns": 3
+  },
+  "screen_ignoring_rules": [
+    {"abilities": ["Infiltrator"]},
+    {"moves": ["Brick Break", "Psychic Fangs", "Raging Bull"], "note": "the move removes the target side's Reflect/Light Screen before dealing damage"}
+  ],
+  "ally_defense_rules": [
+    {"name": "Friend Guard", "abilities": ["Friend Guard"], "multiplier": 0.75}
+  ],
+  "attacker_item_damage_rules": [
+    {"name": "Life Orb", "stage": "final", "modifier_4096": 5324, "items": ["Life Orb"], "multiplier": 1.3},
+    {"name": "Expert Belt", "stage": "final", "items": ["Expert Belt"], "match": {"requires_super_effective": true}, "multiplier": 1.2},
+    {"name": "Mystic Water", "items": ["Mystic Water"], "match": {"type": "Water"}, "multiplier": 1.2, "type_boosting_item": true},
+    {"name": "Charcoal", "items": ["Charcoal"], "match": {"type": "Fire"}, "multiplier": 1.2, "type_boosting_item": true},
+    {"name": "Magnet", "items": ["Magnet"], "match": {"type": "Electric"}, "multiplier": 1.2, "type_boosting_item": true},
+    {"name": "Miracle Seed", "items": ["Miracle Seed"], "match": {"type": "Grass"}, "multiplier": 1.2, "type_boosting_item": true},
+    {"name": "Never-Melt Ice", "items": ["Never-Melt Ice"], "match": {"type": "Ice"}, "multiplier": 1.2, "type_boosting_item": true},
+    {"name": "Black Belt", "items": ["Black Belt"], "match": {"type": "Fighting"}, "multiplier": 1.2, "type_boosting_item": true},
+    {"name": "Poison Barb", "items": ["Poison Barb"], "match": {"type": "Poison"}, "multiplier": 1.2, "type_boosting_item": true},
+    {"name": "Soft Sand", "items": ["Soft Sand"], "match": {"type": "Ground"}, "multiplier": 1.2, "type_boosting_item": true},
+    {"name": "Sharp Beak", "items": ["Sharp Beak"], "match": {"type": "Flying"}, "multiplier": 1.2, "type_boosting_item": true},
+    {"name": "Twisted Spoon", "items": ["Twisted Spoon"], "match": {"type": "Psychic"}, "multiplier": 1.2, "type_boosting_item": true},
+    {"name": "Silver Powder", "items": ["Silver Powder"], "match": {"type": "Bug"}, "multiplier": 1.2, "type_boosting_item": true},
+    {"name": "Hard Stone", "items": ["Hard Stone"], "match": {"type": "Rock"}, "multiplier": 1.2, "type_boosting_item": true},
+    {"name": "Spell Tag", "items": ["Spell Tag"], "match": {"type": "Ghost"}, "multiplier": 1.2, "type_boosting_item": true},
+    {"name": "Dragon Fang", "items": ["Dragon Fang"], "match": {"type": "Dragon"}, "multiplier": 1.2, "type_boosting_item": true},
+    {"name": "Black Glasses", "items": ["Black Glasses"], "match": {"type": "Dark"}, "multiplier": 1.2, "type_boosting_item": true},
+    {"name": "Metal Coat", "items": ["Metal Coat"], "match": {"type": "Steel"}, "multiplier": 1.2, "type_boosting_item": true},
+    {"name": "Silk Scarf", "items": ["Silk Scarf"], "match": {"type": "Normal"}, "multiplier": 1.2, "type_boosting_item": true},
+    {"name": "Normal Gem", "items": ["Normal Gem"], "match": {"type": "Normal"}, "multiplier": 1.3, "consume_on_hit": true},
+    {"name": "Fairy Feather", "items": ["Fairy Feather"], "match": {"type": "Fairy"}, "multiplier": 1.2, "type_boosting_item": true},
+    {"name": "Muscle Band", "modifier_4096": 4505, "items": ["Muscle Band"], "match": {"category": "Physical"}, "multiplier": 1.1},
+    {"name": "Wise Glasses", "modifier_4096": 4505, "items": ["Wise Glasses"], "match": {"category": "Special"}, "multiplier": 1.1}
+  ],
+  "attacker_stat_rules": [
+    {"abilities": ["Huge Power", "Pure Power"], "stats": ["atk"], "multiplier": 2.0},
+    {"abilities": ["Fire Mane"], "stats": ["atk", "spa"], "match": {"type": "Fire"}, "multiplier": 1.5},
+    {"abilities": ["Transistor"], "stats": ["atk", "spa"], "match": {"type": "Electric"}, "multiplier": 1.3},
+    {"abilities": ["Dragon's Maw"], "stats": ["atk", "spa"], "match": {"type": "Dragon"}, "multiplier": 1.5},
+    {"abilities": ["Hustle"], "stats": ["atk"], "multiplier": 1.5},
+    {"abilities": ["Slow Start"], "stats": ["atk"], "match": {"slow_start_active": true}, "multiplier": 0.5},
+    {"abilities": ["Solar Power"], "stats": ["spa"], "match": {"weather": ["sun"]}, "multiplier": 1.5},
+    {"abilities": ["Plus", "Minus"], "stats": ["spa"], "match": {"ally_abilities": ["Plus", "Minus"]}, "multiplier": 1.5}
+  ],
+  "field_aura_rules": [
+    {"abilities": ["Fairy Aura"], "type": "Fairy", "power_multiplier": 1.330078125},
+    {"abilities": ["Dark Aura"], "type": "Dark", "power_multiplier": 1.330078125}
+  ],
+  "target_ability_ignoring_rules": [
+    {"abilities": ["Mold Breaker", "Teravolt", "Turboblaze"]}
+  ],
+  "priority_ability_rules": [
+    {"abilities": ["Gale Wings"], "match": {"type": "Flying"}, "requires_full_hp": true, "priority_boost": 1},
+    {"abilities": ["Prankster"], "match": {"category": "Status"}, "priority_boost": 1}
+  ],
+  "priority_block_ability_rules": [
+    {"abilities": ["Armor Tail", "Queenly Majesty", "Dazzling"], "minimum_priority": 1}
+  ],
+  "emergency_exit_rules": [
+    {"abilities": ["Emergency Exit", "Wimp Out"], "hp_fraction": 0.5}
+  ],
+  "variable_power_rules": [
+    {"move_ids": ["acrobatics"], "mode": "attacker_has_no_item", "power_multiplier": 2},
+    {"move_ids": ["knockoff"], "mode": "target_has_removable_item", "power_multiplier": 1.5},
+    {"move_ids": ["storedpower", "powertrip"], "mode": "positive_attacker_stages", "base": 20, "per_unit": 20},
+    {"move_ids": ["lastrespects"], "mode": "allies_fainted", "base": 50, "per_unit": 50, "max_units": 100},
+    {"move_ids": ["ragefist"], "mode": "times_hit", "base": 50, "per_unit": 50, "max_units": 6},
+    {"move_ids": ["hardpress"], "mode": "target_hp_ratio", "max_power": 100},
+    {"move_ids": ["crushgrip"], "mode": "target_hp_ratio", "max_power": 120},
+    {"move_ids": ["lashout"], "mode": "stats_lowered_this_turn", "power_multiplier": 2},
+    {"move_ids": ["stompingtantrum", "temperflare"], "mode": "last_move_failed", "power_multiplier": 2},
+    {"move_ids": ["facade"], "mode": "attacker_status", "statuses": ["brn", "par", "psn", "tox"], "power_multiplier": 2, "ignores_burn_penalty": true},
+    {"move_ids": ["hex"], "mode": "target_status", "statuses": ["brn", "par", "psn", "tox", "slp", "frz"], "power_multiplier": 2},
+    {"move_ids": ["eruption", "waterspout", "dragonenergy"], "mode": "user_hp_ratio"},
+    {"move_ids": ["flail", "reversal"], "mode": "user_hp_table", "scale": 48, "table": [[2, 200], [5, 150], [10, 100], [17, 80], [33, 40]], "default": 20},
+    {"move_ids": ["electroball"], "mode": "speed_ratio_table", "table": [40, 60, 80, 120, 150]},
+    {"move_ids": ["gyroball"], "mode": "inverse_speed", "factor": 25, "max_power": 150}
+  ],
+  "unmodeled_power_moves": [
+    {"move_ids": ["counter", "mirrorcoat", "metalburst", "comeuppance"], "reason": "damage depends on the damage the user took this turn, which damage() does not receive"},
+    {"move_ids": ["spitup"], "reason": "power depends on the Stockpile count, which damage() does not receive"},
+    {"move_ids": ["beatup"], "reason": "one hit per healthy party member using each one's base Attack; party state is not modeled"},
+    {"move_ids": ["fling"], "reason": "power depends on the held item's Fling power, which is not in the catalog"}
+  ],
+  "fixed_damage_rules": [
+    {"move_ids": ["superfang", "ruination", "naturesmadness"], "mode": "half_target_current_hp"},
+    {"move_ids": ["endeavor"], "mode": "target_minus_user_hp"},
+    {"move_ids": ["nightshade", "seismictoss"], "mode": "level", "level": 50},
+    {"move_ids": ["finalgambit"], "mode": "user_current_hp"},
+    {"move_ids": ["sheercold"], "mode": "ohko", "blocked_by_abilities": ["Sturdy"], "immune_types": ["Ice"]},
+    {"move_ids": ["fissure", "horndrill", "guillotine"], "mode": "ohko", "blocked_by_abilities": ["Sturdy"]}
+  ],
+  "type_immunity_ignoring_rules": [
+    {"abilities": ["Scrappy", "Mind's Eye"], "move_types": ["Normal", "Fighting"], "ignores_immunity_of": ["Ghost"]}
+  ],
+  "move_effectiveness_rules": [
+    {"move_ids": ["freezedry"], "type": "Water", "effectiveness": 2.0}
+  ],
+  "ability_multi_hit_rules": [
+    {"abilities": ["Parental Bond"], "hits": 2, "per_hit_damage_multipliers": [1.0, 0.25], "excluded_flags": ["charge", "futuremove", "noparentalbond"], "excluded_when_spread": true}
+  ],
+  "multi_hit_power_rules": [
+    {
+      "move_ids": ["tripleaxel"],
+      "per_hit_power_multipliers": [1, 2, 3]
+    }
+  ],
+  "weight_power_rules": [
+    {
+      "move_ids": ["lowkick", "grassknot"],
+      "mode": "target_weight_kg",
+      "thresholds": [[0, 20], [10, 40], [25, 60], [50, 80], [100, 100], [200, 120]]
+    },
+    {
+      "move_ids": ["heavyslam", "heatcrash"],
+      "mode": "attacker_to_target_weight_ratio",
+      "thresholds": [[0, 40], [2, 60], [3, 80], [4, 100], [5, 120]]
+    }
+  ]
+}

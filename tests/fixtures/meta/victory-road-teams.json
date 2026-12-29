@@ -1,0 +1,784 @@
+{
+ "schema_version": 1,
+ "regulation_id": "REG_M_C",
+ "source": {
+  "name": "Victory Road Replica Teams",
+  "index_url": "https://example.com/16",
+  "robots_url": "https://example.com/17",
+  "retrieved_at": "2026-09-28T16:29:46+00:00",
+  "notice": "External tournament/ladder evidence; not a local legality source."
+ },
+ "teams": [
+  {
+   "section": "Top cut",
+   "player": "Player 09",
+   "best_result": "10-0",
+   "team_code": "",
+   "paste_url": "https://example.com/18",
+   "team_image_url": "https://example.com/19",
+   "team_pokemon": [
+    "Dragonite Mega",
+    "Floette Mega",
+    "Incineroar",
+    "Gholdengo",
+    "Sneasler",
+    "Rillaboom"
+   ],
+   "paste_details": {
+    "id": "paste-01",
+    "title": "Team 05",
+    "is_public": true,
+    "is_encrypted": false,
+    "has_password": false,
+    "created_at": 1789815058,
+    "teams": [
+     {
+      "name": "Floette-Eternal",
+      "species": "Floette-Eternal",
+      "item": "Floettite",
+      "ability": "Flower Veil",
+      "moves": [
+       "Dazzling Gleam",
+       "Draining Kiss",
+       "Calm Mind",
+       "Protect"
+      ],
+      "nature": "Modest",
+      "gender": "F",
+      "level": 50,
+      "type1": "Fairy",
+      "image": "floette-eternal",
+      "baseStats": {
+       "hp": 74,
+       "atk": 65,
+       "def": 67,
+       "spa": 125,
+       "spd": 128,
+       "spe": 92
+      },
+      "movesWithTypes": [
+       {
+        "name": "Dazzling Gleam",
+        "type": "Fairy",
+        "translation": "Dazzling Gleam"
+       },
+       {
+        "name": "Draining Kiss",
+        "type": "Fairy",
+        "translation": "Draining Kiss"
+       },
+       {
+        "name": "Calm Mind",
+        "type": "Psychic",
+        "translation": "Calm Mind"
+       },
+       {
+        "name": "Protect",
+        "type": "Normal",
+        "translation": "Protect"
+       }
+      ],
+      "nameTranslation": "Floette [Eternal Flower]",
+      "speciesTranslation": "Floette [Eternal Flower]",
+      "itemTranslation": "Floettite",
+      "abilityTranslation": "Flower Veil",
+      "natureTranslation": "Modest",
+      "type1Translation": "Fairy",
+      "megaEvolution": {
+       "megaSpecies": "Floette-Mega",
+       "megaSpeciesTranslation": "Floette [Mega Floette]",
+       "megaImage": "floette-mega",
+       "megaBaseStats": {
+        "hp": 74,
+        "atk": 85,
+        "def": 87,
+        "spa": 155,
+        "spd": 148,
+        "spe": 102
+       },
+       "megaAbility": "Fairy Aura",
+       "megaAbilityTranslation": "Fairy Aura",
+       "megaType1": "Fairy",
+       "megaType1Translation": "Fairy"
+      }
+     },
+     {
+      "name": "Incineroar",
+      "species": "Incineroar",
+      "item": "Sitrus Berry",
+      "ability": "Intimidate",
+      "moves": [
+       "Flare Blitz",
+       "Taunt",
+       "Parting Shot",
+       "Fake Out"
+      ],
+      "nature": "Impish",
+      "level": 50,
+      "type1": "Fire",
+      "type2": "Dark",
+      "image": "incineroar",
+      "baseStats": {
+       "hp": 95,
+       "atk": 115,
+       "def": 90,
+       "spa": 80,
+       "spd": 90,
+       "spe": 60
+      },
+      "movesWithTypes": [
+       {
+        "name": "Flare Blitz",
+        "type": "Fire",
+        "translation": "Flare Blitz"
+       },
+       {
+        "name": "Taunt",
+        "type": "Dark",
+        "translation": "Taunt"
+       },
+       {
+        "name": "Parting Shot",
+        "type": "Dark",
+        "translation": "Parting Shot"
+       },
+       {
+        "name": "Fake Out",
+        "type": "Normal",
+        "translation": "Fake Out"
+       }
+      ],
+      "nameTranslation": "Incineroar",
+      "speciesTranslation": "Incineroar",
+      "itemTranslation": "Sitrus Berry",
+      "abilityTranslation": "Intimidate",
+      "natureTranslation": "Impish",
+      "type1Translation": "Fire",
+      "type2Translation": "Dark"
+     },
+     {
+      "name": "Gholdengo",
+      "species": "Gholdengo",
+      "item": "Life Orb",
+      "ability": "Good as Gold",
+      "moves": [
+       "Make It Rain",
+       "Shadow Ball",
+       "Nasty Plot",
+       "Protect"
+      ],
+      "nature": "Modest",
+      "level": 50,
+      "type1": "Steel",
+      "type2": "Ghost",
+      "image": "gholdengo",
+      "baseStats": {
+       "hp": 87,
+       "atk": 60,
+       "def": 95,
+       "spa": 133,
+       "spd": 91,
+       "spe": 84
+      },
+      "movesWithTypes": [
+       {
+        "name": "Make It Rain",
+        "type": "Steel",
+        "translation": "Make It Rain"
+       },
+       {
+        "name": "Shadow Ball",
+        "type": "Ghost",
+        "translation": "Shadow Ball"
+       },
+       {
+        "name": "Nasty Plot",
+        "type": "Dark",
+        "translation": "Nasty Plot"
+       },
+       {
+        "name": "Protect",
+        "type": "Normal",
+        "translation": "Protect"
+       }
+      ],
+      "nameTranslation": "Gholdengo",
+      "speciesTranslation": "Gholdengo",
+      "itemTranslation": "Life Orb",
+      "abilityTranslation": "Good as Gold",
+      "natureTranslation": "Modest",
+      "type1Translation": "Steel",
+      "type2Translation": "Ghost"
+     },
+     {
+      "name": "Sneasler",
+      "species": "Sneasler",
+      "item": "White Herb",
+      "ability": "Unburden",
+      "moves": [
+       "Rock Tomb",
+       "Protect",
+       "Close Combat",
+       "Dire Claw"
+      ],
+      "nature": "Adamant",
+      "level": 50,
+      "type1": "Fighting",
+      "type2": "Poison",
+      "image": "sneasler",
+      "baseStats": {
+       "hp": 80,
+       "atk": 130,
+       "def": 60,
+       "spa": 40,
+       "spd": 80,
+       "spe": 120
+      },
+      "movesWithTypes": [
+       {
+        "name": "Rock Tomb",
+        "type": "Rock",
+        "translation": "Rock Tomb"
+       },
+       {
+        "name": "Protect",
+        "type": "Normal",
+        "translation": "Protect"
+       },
+       {
+        "name": "Close Combat",
+        "type": "Fighting",
+        "translation": "Close Combat"
+       },
+       {
+        "name": "Dire Claw",
+        "type": "Poison",
+        "translation": "Dire Claw"
+       }
+      ],
+      "nameTranslation": "Sneasler",
+      "speciesTranslation": "Sneasler",
+      "itemTranslation": "White Herb",
+      "abilityTranslation": "Unburden",
+      "natureTranslation": "Adamant",
+      "type1Translation": "Fighting",
+      "type2Translation": "Poison"
+     },
+     {
+      "name": "Rillaboom",
+      "species": "Rillaboom",
+      "item": "Miracle Seed",
+      "ability": "Grassy Surge",
+      "moves": [
+       "Wood Hammer",
+       "High Horsepower",
+       "Grassy Glide",
+       "Fake Out"
+      ],
+      "nature": "Adamant",
+      "level": 50,
+      "type1": "Grass",
+      "image": "rillaboom",
+      "baseStats": {
+       "hp": 100,
+       "atk": 125,
+       "def": 90,
+       "spa": 60,
+       "spd": 70,
+       "spe": 85
+      },
+      "movesWithTypes": [
+       {
+        "name": "Wood Hammer",
+        "type": "Grass",
+        "translation": "Wood Hammer"
+       },
+       {
+        "name": "High Horsepower",
+        "type": "Ground",
+        "translation": "High Horsepower"
+       },
+       {
+        "name": "Grassy Glide",
+        "type": "Grass",
+        "translation": "Grassy Glide"
+       },
+       {
+        "name": "Fake Out",
+        "type": "Normal",
+        "translation": "Fake Out"
+       }
+      ],
+      "nameTranslation": "Rillaboom",
+      "speciesTranslation": "Rillaboom",
+      "itemTranslation": "Miracle Seed",
+      "abilityTranslation": "Grassy Surge",
+      "natureTranslation": "Adamant",
+      "type1Translation": "Grass"
+     },
+     {
+      "name": "Dragonite",
+      "species": "Dragonite",
+      "item": "Dragoninite",
+      "ability": "Inner Focus",
+      "moves": [
+       "Dragon Pulse",
+       "Heat Wave",
+       "Tailwind",
+       "Protect"
+      ],
+      "nature": "Modest",
+      "level": 50,
+      "type1": "Dragon",
+      "type2": "Flying",
+      "image": "dragonite",
+      "baseStats": {
+       "hp": 91,
+       "atk": 134,
+       "def": 95,
+       "spa": 100,
+       "spd": 100,
+       "spe": 80
+      },
+      "movesWithTypes": [
+       {
+        "name": "Dragon Pulse",
+        "type": "Dragon",
+        "translation": "Dragon Pulse"
+       },
+       {
+        "name": "Heat Wave",
+        "type": "Fire",
+        "translation": "Heat Wave"
+       },
+       {
+        "name": "Tailwind",
+        "type": "Flying",
+        "translation": "Tailwind"
+       },
+       {
+        "name": "Protect",
+        "type": "Normal",
+        "translation": "Protect"
+       }
+      ],
+      "nameTranslation": "Dragonite",
+      "speciesTranslation": "Dragonite",
+      "itemTranslation": "Dragoninite",
+      "abilityTranslation": "Inner Focus",
+      "natureTranslation": "Modest",
+      "type1Translation": "Dragon",
+      "type2Translation": "Flying",
+      "megaEvolution": {
+       "megaSpecies": "Dragonite-Mega",
+       "megaSpeciesTranslation": "Dragonite [Mega Dragonite]",
+       "megaImage": "dragonite-mega",
+       "megaBaseStats": {
+        "hp": 91,
+        "atk": 124,
+        "def": 115,
+        "spa": 145,
+        "spd": 125,
+        "spe": 100
+       },
+       "megaAbility": "Multiscale",
+       "megaAbilityTranslation": "Multiscale",
+       "megaType1": "Dragon",
+       "megaType2": "Flying",
+       "megaType1Translation": "Dragon",
+       "megaType2Translation": "Flying"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "section": "Top cut",
+   "player": "Player 10",
+   "best_result": "8-2",
+   "team_code": "",
+   "paste_url": "https://example.com/20",
+   "team_image_url": "https://example.com/21",
+   "team_pokemon": [
+    "Lucario Mega Z",
+    "Gardevoir Mega",
+    "Armarouge",
+    "Annihilape",
+    "Sneasler",
+    "Indeedee F"
+   ],
+   "paste_details": {
+    "id": "paste-02",
+    "title": "Team 06",
+    "is_public": true,
+    "is_encrypted": false,
+    "has_password": false,
+    "created_at": 1789754773,
+    "teams": [
+     {
+      "name": "Nick C",
+      "species": "Gardevoir",
+      "item": "Gardevoirite",
+      "ability": "Trace",
+      "moves": [
+       "Hyper Voice",
+       "Expanding Force",
+       "Thunderbolt",
+       "Protect"
+      ],
+      "nature": "Modest",
+      "level": 50,
+      "shiny": true,
+      "type1": "Psychic",
+      "type2": "Fairy",
+      "image": "gardevoir",
+      "baseStats": {
+       "hp": 68,
+       "atk": 65,
+       "def": 65,
+       "spa": 125,
+       "spd": 115,
+       "spe": 80
+      },
+      "movesWithTypes": [
+       {
+        "name": "Hyper Voice",
+        "type": "Normal",
+        "translation": "Hyper Voice"
+       },
+       {
+        "name": "Expanding Force",
+        "type": "Psychic",
+        "translation": "Expanding Force"
+       },
+       {
+        "name": "Thunderbolt",
+        "type": "Electric",
+        "translation": "Thunderbolt"
+       },
+       {
+        "name": "Protect",
+        "type": "Normal",
+        "translation": "Protect"
+       }
+      ],
+      "speciesTranslation": "Gardevoir",
+      "itemTranslation": "Gardevoirite",
+      "abilityTranslation": "Trace",
+      "natureTranslation": "Modest",
+      "type1Translation": "Psychic",
+      "type2Translation": "Fairy",
+      "megaEvolution": {
+       "megaSpecies": "Gardevoir-Mega",
+       "megaSpeciesTranslation": "Gardevoir [Mega Gardevoir]",
+       "megaImage": "gardevoir-mega",
+       "megaBaseStats": {
+        "hp": 68,
+        "atk": 85,
+        "def": 65,
+        "spa": 165,
+        "spd": 135,
+        "spe": 100
+       },
+       "megaAbility": "Pixilate",
+       "megaAbilityTranslation": "Pixilate",
+       "megaType1": "Psychic",
+       "megaType2": "Fairy",
+       "megaType1Translation": "Psychic",
+       "megaType2Translation": "Fairy"
+      }
+     },
+     {
+      "name": "Nick A",
+      "species": "Indeedee-F",
+      "item": "Colbur Berry",
+      "ability": "Psychic Surge",
+      "moves": [
+       "Psychic",
+       "Helping Hand",
+       "Follow Me",
+       "Protect"
+      ],
+      "nature": "Bold",
+      "level": 50,
+      "shiny": true,
+      "type1": "Psychic",
+      "type2": "Normal",
+      "image": "indeedee-f",
+      "baseStats": {
+       "hp": 70,
+       "atk": 55,
+       "def": 65,
+       "spa": 95,
+       "spd": 105,
+       "spe": 85
+      },
+      "movesWithTypes": [
+       {
+        "name": "Psychic",
+        "type": "Psychic",
+        "translation": "Psychic"
+       },
+       {
+        "name": "Helping Hand",
+        "type": "Normal",
+        "translation": "Helping Hand"
+       },
+       {
+        "name": "Follow Me",
+        "type": "Normal",
+        "translation": "Follow Me"
+       },
+       {
+        "name": "Protect",
+        "type": "Normal",
+        "translation": "Protect"
+       }
+      ],
+      "speciesTranslation": "Indeedee [Female]",
+      "itemTranslation": "Colbur Berry",
+      "abilityTranslation": "Psychic Surge",
+      "natureTranslation": "Bold",
+      "type1Translation": "Psychic",
+      "type2Translation": "Normal"
+     },
+     {
+      "name": "Nick B",
+      "species": "Sneasler",
+      "item": "Psychic Seed",
+      "ability": "Unburden",
+      "moves": [
+       "Dire Claw",
+       "Close Combat",
+       "Rock Tomb",
+       "Protect"
+      ],
+      "nature": "Adamant",
+      "level": 50,
+      "shiny": true,
+      "type1": "Fighting",
+      "type2": "Poison",
+      "image": "sneasler",
+      "baseStats": {
+       "hp": 80,
+       "atk": 130,
+       "def": 60,
+       "spa": 40,
+       "spd": 80,
+       "spe": 120
+      },
+      "movesWithTypes": [
+       {
+        "name": "Dire Claw",
+        "type": "Poison",
+        "translation": "Dire Claw"
+       },
+       {
+        "name": "Close Combat",
+        "type": "Fighting",
+        "translation": "Close Combat"
+       },
+       {
+        "name": "Rock Tomb",
+        "type": "Rock",
+        "translation": "Rock Tomb"
+       },
+       {
+        "name": "Protect",
+        "type": "Normal",
+        "translation": "Protect"
+       }
+      ],
+      "speciesTranslation": "Sneasler",
+      "itemTranslation": "Psychic Seed",
+      "abilityTranslation": "Unburden",
+      "natureTranslation": "Adamant",
+      "type1Translation": "Fighting",
+      "type2Translation": "Poison"
+     },
+     {
+      "name": "Lucario",
+      "species": "Lucario",
+      "item": "Lucarionite Z",
+      "ability": "Inner Focus",
+      "moves": [
+       "Flash Cannon",
+       "Aura Sphere",
+       "Dark Pulse",
+       "Detect"
+      ],
+      "nature": "Timid",
+      "level": 50,
+      "shiny": true,
+      "type1": "Fighting",
+      "type2": "Steel",
+      "image": "lucario",
+      "baseStats": {
+       "hp": 70,
+       "atk": 110,
+       "def": 70,
+       "spa": 115,
+       "spd": 70,
+       "spe": 90
+      },
+      "movesWithTypes": [
+       {
+        "name": "Flash Cannon",
+        "type": "Steel",
+        "translation": "Flash Cannon"
+       },
+       {
+        "name": "Aura Sphere",
+        "type": "Fighting",
+        "translation": "Aura Sphere"
+       },
+       {
+        "name": "Dark Pulse",
+        "type": "Dark",
+        "translation": "Dark Pulse"
+       },
+       {
+        "name": "Detect",
+        "type": "Fighting",
+        "translation": "Detect"
+       }
+      ],
+      "nameTranslation": "Lucario",
+      "speciesTranslation": "Lucario",
+      "itemTranslation": "Lucarionite Z",
+      "abilityTranslation": "Inner Focus",
+      "natureTranslation": "Timid",
+      "type1Translation": "Fighting",
+      "type2Translation": "Steel",
+      "megaEvolution": {
+       "megaSpecies": "Lucario-Mega-Z",
+       "megaSpeciesTranslation": "Lucario [Mega Lucario Z]",
+       "megaImage": "lucario-mega-z",
+       "megaBaseStats": {
+        "hp": 70,
+        "atk": 100,
+        "def": 70,
+        "spa": 164,
+        "spd": 70,
+        "spe": 151
+       },
+       "megaAbility": "Aura Guard",
+       "megaAbilityTranslation": "Aura Guard",
+       "megaType1": "Fighting",
+       "megaType2": "Steel",
+       "megaType1Translation": "Fighting",
+       "megaType2Translation": "Steel"
+      }
+     },
+     {
+      "name": "Nick D",
+      "species": "Annihilape",
+      "item": "Choice Scarf",
+      "ability": "Defiant",
+      "moves": [
+       "Close Combat",
+       "Ice Punch",
+       "Phantom Force",
+       "Shadow Claw"
+      ],
+      "nature": "Jolly",
+      "level": 50,
+      "shiny": true,
+      "type1": "Fighting",
+      "type2": "Ghost",
+      "image": "annihilape",
+      "baseStats": {
+       "hp": 110,
+       "atk": 115,
+       "def": 80,
+       "spa": 50,
+       "spd": 90,
+       "spe": 90
+      },
+      "movesWithTypes": [
+       {
+        "name": "Close Combat",
+        "type": "Fighting",
+        "translation": "Close Combat"
+       },
+       {
+        "name": "Ice Punch",
+        "type": "Ice",
+        "translation": "Ice Punch"
+       },
+       {
+        "name": "Phantom Force",
+        "type": "Ghost",
+        "translation": "Phantom Force"
+       },
+       {
+        "name": "Shadow Claw",
+        "type": "Ghost",
+        "translation": "Shadow Claw"
+       }
+      ],
+      "speciesTranslation": "Annihilape",
+      "itemTranslation": "Choice Scarf",
+      "abilityTranslation": "Defiant",
+      "natureTranslation": "Jolly",
+      "type1Translation": "Fighting",
+      "type2Translation": "Ghost"
+     },
+     {
+      "name": "Nick E",
+      "species": "Armarouge",
+      "item": "Focus Sash",
+      "ability": "Flash Fire",
+      "moves": [
+       "Armor Cannon",
+       "Expanding Force",
+       "Wide Guard",
+       "Protect"
+      ],
+      "nature": "Timid",
+      "level": 50,
+      "type1": "Fire",
+      "type2": "Psychic",
+      "image": "armarouge",
+      "baseStats": {
+       "hp": 85,
+       "atk": 60,
+       "def": 100,
+       "spa": 125,
+       "spd": 80,
+       "spe": 75
+      },
+      "movesWithTypes": [
+       {
+        "name": "Armor Cannon",
+        "type": "Fire",
+        "translation": "Armor Cannon"
+       },
+       {
+        "name": "Expanding Force",
+        "type": "Psychic",
+        "translation": "Expanding Force"
+       },
+       {
+        "name": "Wide Guard",
+        "type": "Rock",
+        "translation": "Wide Guard"
+       },
+       {
+        "name": "Protect",
+        "type": "Normal",
+        "translation": "Protect"
+       }
+      ],
+      "speciesTranslation": "Armarouge",
+      "itemTranslation": "Focus Sash",
+      "abilityTranslation": "Flash Fire",
+      "natureTranslation": "Timid",
+      "type1Translation": "Fire",
+      "type2Translation": "Psychic"
+     }
+    ]
+   }
+  }
+ ]
+}

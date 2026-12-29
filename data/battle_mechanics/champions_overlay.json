@@ -1,0 +1,119 @@
+{
+  "moves": {
+    "clangoroussoul": {
+      "accuracy": true
+    },
+    "crabhammer": {
+      "accuracy": 95
+    },
+    "crushclaw": {
+      "flags": [
+        "contact",
+        "metronome",
+        "mirror",
+        "protect",
+        "slicing"
+      ]
+    },
+    "direclaw": {
+      "flags": [
+        "contact",
+        "metronome",
+        "mirror",
+        "protect",
+        "slicing"
+      ],
+      "secondary_chance": 30
+    },
+    "doubleshock": {
+      "flags": [
+        "contact",
+        "mirror",
+        "protect",
+        "punch"
+      ]
+    },
+    "dragoncheer": {
+      "flags": [
+        "allyanim",
+        "bypasssub",
+        "metronome",
+        "sound"
+      ]
+    },
+    "dragonclaw": {
+      "flags": [
+        "contact",
+        "metronome",
+        "mirror",
+        "protect",
+        "slicing"
+      ]
+    },
+    "frostbreath": {
+      "accuracy": 100
+    },
+    "geargrind": {
+      "accuracy": 90
+    },
+    "howl": {
+      "flags": [
+        "bypasssub",
+        "metronome",
+        "snatch",
+        "sound"
+      ]
+    },
+    "ironhead": {
+      "secondary_chance": 20
+    },
+    "makeitrain": {
+      "accuracy": 95
+    },
+    "metalclaw": {
+      "flags": [
+        "contact",
+        "metronome",
+        "mirror",
+        "protect",
+        "slicing"
+      ]
+    },
+    "metalsound": {
+      "accuracy": 100
+    },
+    "moonblast": {
+      "secondary_chance": 10
+    },
+    "rockslide": {
+      "accuracy": 95,
+      "secondary_chance": 20
+    },
+    "screech": {
+      "accuracy": 100
+    },
+    "shadowclaw": {
+      "flags": [
+        "contact",
+        "metronome",
+        "mirror",
+        "protect",
+        "slicing"
+      ]
+    },
+    "steelwing": {
+      "accuracy": 100
+    },
+    "syrupbomb": {
+      "accuracy": 90
+    }
+  },
+  "schema_version": 1,
+  "source": {
+    "commit": "4d52ec0f6f0f716ae2ad96bc83ac2d6ffaa5e23b",
+    "provider": "pokemon-showdown data/mods/champions/moves.ts",
+    "retrieved_at": "2026-12-03T15:39:59+00:00",
+    "status": "comunitaria",
+    "url": "https://raw.githubusercontent.com/smogon/pokemon-showdown/4d52ec0f6f0f716ae2ad96bc83ac2d6ffaa5e23b/data/mods/champions/moves.ts"
+  }
+}

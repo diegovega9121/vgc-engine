@@ -1,0 +1,17 @@
+{
+  "generated_at": "2026-10-05T00:00:00",
+  "matches": [
+    {
+      "id": "fixture-1", "file": "fixtures/fixture-1.log", "date": "2026-10-05",
+      "opponent": "rival", "win": true, "turns": 8, "forfeited_by": null,
+      "my_team": ["Female Indeedee", "Gardevoir", "Garchomp", "Archaludon", "Pelipper", "Armarouge"],
+      "my_lead": ["Female Indeedee", "Gardevoir"], "my_transformation": "Gardevoir",
+      "opp_team": ["Kingambit", "Sneasler"], "opp_transformation": null
+    }
+  ],
+  "metrics": {"all": {
+    "opponent_sets": {"Sneasler": {"moves": {"Close Combat": 1},
+      "items": {"Psychic Seed": 1}, "abilities": {"Unburden": 1}}},
+    "meta_trend": {"delta": {"species": {"Kingambit": 2.0, "Sneasler": -2.0}}}
+  }}
+}

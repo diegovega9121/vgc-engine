@@ -1,0 +1,118 @@
+|j|☆player
+
+|j|☆rival03
+|t:|1788991198
+|gametype|doubles
+|player|p1|player|1|1127
+|player|p2|rival03|1|1195
+|gen|9
+|tier|[Gen 9 Champions] VGC 2026 Reg M-C
+|rated|
+|rule|Species Clause: Limit one of each Pokémon
+|rule|Item Clause: Limit 1 of each item
+|clearpoke
+|poke|p1|Lucario, L50, M|
+|poke|p1|Grimmsnarl, L50, M|
+|poke|p1|Whimsicott, L50, F|
+|poke|p1|Incineroar, L50, F|
+|poke|p1|Aerodactyl, L50, F|
+|poke|p1|Archaludon, L50, F|
+|poke|p2|Metagross, L50|
+|poke|p2|Indeedee, L50, M|
+|poke|p2|Sneasler, L50, F|
+|poke|p2|Samurott-Hisui, L50, F|
+|poke|p2|Incineroar, L50, M|
+|poke|p2|Rillaboom, L50, M|
+|teampreview|4
+|uhtml|otsrequest|<button name="send" value="/acceptopenteamsheets" class="button" style="margin-right: 10px;"><strong>Accept Open Team Sheets</strong></button><button name="send" value="/rejectopenteamsheets" class="button" style="margin-top: 10px"><strong>Deny Open Team Sheets</strong></button>
+|inactive|Battle timer is ON: inactive players will automatically lose when time's up. (requested by rival03)
+|inactive|Time left: 90 sec this turn | 420 sec total | 90 sec grace
+|inactive|rival03 has 60 seconds left.
+|
+|t:|1788991234
+|teamsize|p1|4
+|teamsize|p2|4
+|start
+|uhtmlchange|otsrequest|
+|switch|p1a: Grimmsnarl|Grimmsnarl, L50, M|202/202
+|switch|p1b: Incineroar|Incineroar, L50, F|202/202
+|switch|p2a: Sneasler|Sneasler, L50, F|100/100
+|switch|p2b: Indeedee|Indeedee, L50, M|100/100
+|-fieldstart|move: Psychic Terrain|[from] ability: Psychic Surge|[of] p2b: Indeedee
+|-enditem|p2a: Sneasler|Psychic Seed
+|-boost|p2a: Sneasler|spd|1|[from] item: Psychic Seed
+|-ability|p1b: Incineroar|Intimidate|boost
+|-unboost|p2a: Sneasler|atk|1
+|-unboost|p2b: Indeedee|atk|1
+|turn|1
+|inactive|Time left: 55 sec this turn | 420 sec total
+|inactive|player has 30 seconds left.
+|
+|t:|1788991265
+|switch|p2b: Samurott|Samurott-Hisui, L50, F|100/100
+|move|p1a: Grimmsnarl|Reflect|p1a: Grimmsnarl
+|-sidestart|p1: player|Reflect
+|move|p2a: Sneasler|Coaching|p2b: Samurott
+|-boost|p2b: Samurott|atk|1
+|-boost|p2b: Samurott|def|1
+|move|p1b: Incineroar|Parting Shot|p2a: Sneasler
+|-unboost|p2a: Sneasler|atk|1
+|-unboost|p2a: Sneasler|spa|1
+|inactive|Time left: 55 sec this turn | 390 sec total
+|
+|t:|1788991276
+|switch|p1b: Lucario|Lucario, L50, M|147/147|[from] Parting Shot
+|
+|upkeep
+|turn|2
+|inactive|Time left: 55 sec this turn | 380 sec total
+|
+|t:|1788991295
+|switch|p1a: Incineroar|Incineroar, L50, F|202/202
+|-ability|p1a: Incineroar|Intimidate|boost
+|-unboost|p2a: Sneasler|atk|1
+|-unboost|p2b: Samurott|atk|1
+|detailschange|p1b: Lucario|Lucario-Mega-Z, L50, M
+|-mega|p1b: Lucario|Lucario|Lucarionite Z
+|move|p2a: Sneasler|Rock Slide|p1b: Lucario|[spread] p1a,p1b
+|-supereffective|p1a: Incineroar|1
+|-resisted|p1b: Lucario|2
+|-damage|p1a: Incineroar|186/202
+|-damage|p1b: Lucario|144/147
+|move|p1b: Lucario|Aura Sphere|p2b: Samurott
+|-supereffective|p2b: Samurott|1
+|-damage|p2b: Samurott|0 fnt
+|faint|p2b: Samurott
+|
+|upkeep
+|
+|t:|1788991309
+|switch|p2b: Indeedee|Indeedee, L50, M|100/100
+|turn|3
+|inactive|Time left: 55 sec this turn | 365 sec total
+|
+|t:|1788991318
+|move|p1b: Lucario|Protect|p1b: Lucario
+|-singleturn|p1b: Lucario|Protect
+|move|p2a: Sneasler|Close Combat|p1b: Lucario
+|-activate|p1b: Lucario|move: Protect
+|move|p2b: Indeedee|Expanding Force|p1a: Incineroar|[spread] 
+|-activate|p1b: Lucario|move: Protect
+|-immune|p1a: Incineroar
+|move|p1a: Incineroar|Darkest Lariat|p2b: Indeedee
+|-supereffective|p2b: Indeedee|1
+|-damage|p2b: Indeedee|0 fnt
+|faint|p2b: Indeedee
+|
+|upkeep
+|
+|t:|1788991320
+|switch|p2b: Metagross|Metagross, L50|100/100
+|turn|4
+|inactive|Time left: 55 sec this turn | 360 sec total
+|-message|rival03 forfeited.
+|
+|win|player
+|raw|player's rating: 1127 → <strong>1157</strong><br />(+30 for winning)
+|raw|rival03's rating: 1195 → <strong>1165</strong><br />(-30 for losing)
+|l|☆rival03

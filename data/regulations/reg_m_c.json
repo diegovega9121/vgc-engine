@@ -1,0 +1,60 @@
+{
+  "schema_version": 1,
+  "regulation_id": "REG_M_C",
+  "name": "Pokémon Champions Regulation M-C",
+  "allowed_dexes": ["Pokémon Champions M-B roster", "M-C additions"],
+  "valid_from": "2026-09-09",
+  "valid_to": "2026-12-02",
+  "allow_restricted_legendaries": false,
+  "allow_paradox": true,
+  "max_restricted_count": 0,
+  "allow_megas": true,
+  "max_mega_count": 1,
+  "restricted_pokemon": [],
+  "paradox_pokemon": [],
+  "banned_pokemon": [],
+  "banned_items": [],
+  "banned_moves": {
+    "Politoed": ["Pound"],
+    "Archaludon": ["Mirror Coat", "Metal Burst"]
+  },
+  "move_power_overrides": {
+    "Slash": 80,
+    "Snipe Shot": 85,
+    "Meteor Assault": 170
+  },
+  "move_secondary_chance_overrides": {
+    "Rock Slide": 30
+  },
+  "move_pp_overrides": {
+    "Wish": 8,
+    "Strength Sap": 8,
+    "Electro Shot": 12
+  },
+  "catalogs": {
+    "roster": "data/catalogs/reg_m_c/reg-m-c-pkm-list.md",
+    "movesets": ["data/catalogs/reg_m_c/reg-m-c-movesets.md", "data/catalogs/reg_m_b/reg-m-b-movesets.md"],
+    "items": "data/catalogs/reg_m_c/item-list.md",
+    "moveset_cache": ".reg-m-c-serebii-cache.json"
+  },
+  "data_sources": {
+    "regulation_changes": "https://gamewith.ai/pokemon-champions/en/articles/regulation-mc",
+    "movesets": "https://www.serebii.net/pokedex-champions/",
+    "meta_teams_index": "https://metavgc.com/teams/featured/regulation-mc",
+    "meta_teams_marker": "M-C",
+    "move_secondary_chance_overrides": "pre-patch 1.3.0 values: pokemon-showdown@4d52ec0 data/mods/championsregmb/moves.ts (comunitaria)"
+  },
+  "scraper": {
+    "profile": "gamewith_regulation_delta",
+    "base_regulation": "REG_M_B",
+    "expected_counts": {
+      "mega_pokemon": 6,
+      "standard_pokemon": 29,
+      "items": 18,
+      "abilities": 15,
+      "moves": 14,
+      "banned_moves": 3,
+      "pp_changes": 2
+    }
+  }
+}

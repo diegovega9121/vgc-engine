@@ -1,0 +1,22 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+.playwright-mcp/
+graphify-out/
+# Logs extraidos de los .html de replays: cache regenerable (CLAUDE.md)
+reg-m-*/replays/*.log
+# Volcados de Git Bash y caches de scrapers (regenerables)
+bash.exe.stackdump
+.reg-m-*-serebii-cache.json
+
+# Windows, linters y datos locales del usuario
+desktop.ini
+.ruff_cache/
+.venv/
+.reg-m-*-cache.json
+.claude/scheduled_tasks.lock
+.claude/settings.local.json
+
+# Your own teams, replays and reports
+reg-m-*/
+.claude/skills/vgc-replays/references/usuario.md

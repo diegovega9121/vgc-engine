@@ -1,0 +1,31 @@
+{
+  "generated_at": "2026-10-05T00:00:00",
+  "metrics": {
+    "results": {
+      "teams": 2,
+      "usage": [
+        {"species": "Kingambit", "teams": 1, "pct": 50.0},
+        {"species": "Sneasler", "teams": 1, "pct": 50.0}
+      ],
+      "transformations": [], "pairs": [], "trios": []
+    },
+    "dominant_sets": {
+      "Kingambit": {
+        "n": 1, "n_with_spread": 1,
+        "item": [{"value": "Sitrus Berry", "n": 1}],
+        "ability": [{"value": "Defiant", "n": 1}],
+        "nature": [{"value": "Adamant", "n": 1}],
+        "stat_points": [{"value": {"hp": 32, "atk": 32, "spd": 2}, "n": 1}],
+        "moves": [{"value": "Iron Head", "n": 1}, {"value": "Kowtow Cleave", "n": 1}]
+      },
+      "Sneasler": {
+        "n": 1, "n_with_spread": 1,
+        "item": [{"value": "Psychic Seed", "n": 1}],
+        "ability": [{"value": "Unburden", "n": 1}],
+        "nature": [{"value": "Jolly", "n": 1}],
+        "stat_points": [{"value": {"hp": 2, "atk": 32, "spe": 32}, "n": 1}],
+        "moves": [{"value": "Close Combat", "n": 1}, {"value": "Dire Claw", "n": 1}]
+      }
+    }
+  }
+}

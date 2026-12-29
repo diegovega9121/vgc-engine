@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "source": "Pokémon Showdown public replay API",
+  "regulations": {
+    "REG_M_C": {
+      "formats": [
+        "gen9championsvgc2026regmc",
+        "gen9championsvgc2026regmcbo3"
+      ],
+      "output": "reg-m-c/replays/json"
+    },
+    "REG_M_D": {
+      "formats": [
+        "gen9championsvgc2026regmd",
+        "gen9championsvgc2026regmdbo3"
+      ],
+      "output": "reg-m-d/replays/json"
+    }
+  }
+}

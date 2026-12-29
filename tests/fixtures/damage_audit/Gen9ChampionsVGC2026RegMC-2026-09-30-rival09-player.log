@@ -1,0 +1,158 @@
+|j|☆rival09
+|j|☆player
+
+|t:|1790805667
+|gametype|doubles
+|player|p1|rival09|1|1365
+|player|p2|player|1|1273
+|gen|9
+|tier|[Gen 9 Champions] VGC 2026 Reg M-C
+|rated|
+|rule|Species Clause: Limit one of each Pokémon
+|rule|Item Clause: Limit 1 of each item
+|clearpoke
+|poke|p1|Salamence, L50, M|
+|poke|p1|Raichu, L50, F|
+|poke|p1|Sylveon, L50, M|
+|poke|p1|Arcanine-Hisui, L50, M|
+|poke|p1|Rillaboom, L50, M|
+|poke|p1|Gholdengo, L50|
+|poke|p2|Indeedee-F, L50, F|
+|poke|p2|Gardevoir, L50, F|
+|poke|p2|Sneasler, L50, M|
+|poke|p2|Metagross, L50|
+|poke|p2|Pelipper, L50, F|
+|poke|p2|Archaludon, L50, M|
+|teampreview|4
+|uhtml|otsrequest|<button name="send" value="/acceptopenteamsheets" class="button" style="margin-right: 10px;"><strong>Accept Open Team Sheets</strong></button><button name="send" value="/rejectopenteamsheets" class="button" style="margin-top: 10px"><strong>Deny Open Team Sheets</strong></button>
+|inactive|Battle timer is ON: inactive players will automatically lose when time's up. (requested by rival09)
+|inactive|Time left: 90 sec this turn | 420 sec total | 90 sec grace
+|
+|t:|1790805685
+|teamsize|p1|4
+|teamsize|p2|4
+|start
+|uhtmlchange|otsrequest|
+|switch|p1a: Gholdengo|Gholdengo, L50|100/100
+|switch|p1b: Raichu|Raichu, L50, F|100/100
+|switch|p2a: Indeedee|Indeedee-F, L50, F|177/177
+|switch|p2b: Gardevoir|Gardevoir, L50, F|145/145
+|-ability|p2b: Gardevoir|Good as Gold|Trace|[from] ability: Trace|[of] p1a: Gholdengo
+|-fieldstart|move: Psychic Terrain|[from] ability: Psychic Surge|[of] p2a: Indeedee
+|turn|1
+|inactive|Time left: 55 sec this turn | 420 sec total
+|inactive|player has 30 seconds left.
+|
+|t:|1790805712
+|detailschange|p1b: Raichu|Raichu-Mega-Y, L50, F
+|-mega|p1b: Raichu|Raichu|Raichunite Y
+|detailschange|p2b: Gardevoir|Gardevoir-Mega, L50, F
+|-mega|p2b: Gardevoir|Gardevoir|Gardevoirite
+|move|p2a: Indeedee|Follow Me|p2a: Indeedee
+|-singleturn|p2a: Indeedee|move: Follow Me
+|move|p1b: Raichu|Zap Cannon|p2a: Indeedee
+|-damage|p2a: Indeedee|78/177
+|-status|p2a: Indeedee|par
+|move|p2b: Gardevoir|Hyper Voice|p1a: Gholdengo|[spread] p1a,p1b
+|-resisted|p1a: Gholdengo|1
+|-damage|p1a: Gholdengo|70/100
+|-damage|p1b: Raichu|25/100
+|move|p1a: Gholdengo|Make It Rain|p2a: Indeedee|[spread] p2a,p2b
+|-supereffective|p2b: Gardevoir|1
+|-damage|p2a: Indeedee|0 fnt
+|-damage|p2b: Gardevoir|0 fnt
+|-unboost|p1a: Gholdengo|spa|2
+|faint|p2a: Indeedee
+|faint|p2b: Gardevoir
+|-damage|p1a: Gholdengo|61/100|[from] item: Life Orb
+|
+|upkeep
+|inactive|Time left: 55 sec this turn | 395 sec total
+|inactive|player has 30 seconds left.
+|
+|t:|1790805742
+|switch|p2b: Archaludon|Archaludon, L50, M|197/197
+|switch|p2a: Pelipper|Pelipper, L50, F|137/137
+|-weather|RainDance|[from] ability: Drizzle|[of] p2a: Pelipper
+|turn|2
+|inactive|Time left: 55 sec this turn | 370 sec total
+|
+|t:|1790805752
+|switch|p1a: Rillaboom|Rillaboom, L50, M|100/100
+|-fieldstart|move: Grassy Terrain|[from] ability: Grassy Surge|[of] p1a: Rillaboom
+|move|p1b: Raichu|Protect|p1b: Raichu
+|-singleturn|p1b: Raichu|Protect
+|move|p2b: Archaludon|Protect|p2b: Archaludon
+|-singleturn|p2b: Archaludon|Protect
+|move|p2a: Pelipper|Icy Wind|p1b: Raichu|[spread] p1a
+|-activate|p1b: Raichu|move: Protect
+|-supereffective|p1a: Rillaboom|1
+|-damage|p1a: Rillaboom|73/100
+|-unboost|p1a: Rillaboom|spe|1
+|
+|-weather|RainDance|[upkeep]
+|-heal|p1b: Raichu|31/100|[from] Grassy Terrain
+|-heal|p1a: Rillaboom|79/100|[from] Grassy Terrain
+|-heal|p1a: Rillaboom|85/100|[from] item: Leftovers
+|upkeep
+|turn|3
+|inactive|Time left: 55 sec this turn | 360 sec total
+|
+|t:|1790805774
+|move|p1a: Rillaboom|Fake Out|p2a: Pelipper
+|-damage|p2a: Pelipper|111/137
+|move|p1b: Raichu|Focus Blast|p2b: Archaludon
+|-supereffective|p2b: Archaludon|1
+|-damage|p2b: Archaludon|21/197
+|-ability|p2b: Archaludon|Stamina|boost
+|-boost|p2b: Archaludon|def|1
+|cant|p2a: Pelipper|flinch
+|move|p2b: Archaludon|Electro Shot||[still]
+|-prepare|p2b: Archaludon|Electro Shot
+|-boost|p2b: Archaludon|spa|1
+|-anim|p2b: Archaludon|Electro Shot|p1b: Raichu
+|-resisted|p1b: Raichu|1
+|-damage|p1b: Raichu|0 fnt
+|faint|p1b: Raichu
+|
+|-weather|RainDance|[upkeep]
+|-heal|p2b: Archaludon|33/197|[from] Grassy Terrain
+|-heal|p2b: Archaludon|45/197|[from] item: Leftovers
+|-heal|p1a: Rillaboom|91/100|[from] Grassy Terrain
+|-heal|p1a: Rillaboom|97/100|[from] item: Leftovers
+|upkeep
+|
+|t:|1790805788
+|switch|p1b: Gholdengo|Gholdengo, L50|61/100
+|turn|4
+|inactive|Time left: 55 sec this turn | 340 sec total
+|
+|t:|1790805800
+|move|p2b: Archaludon|Protect|p2b: Archaludon
+|-singleturn|p2b: Archaludon|Protect
+|move|p1b: Gholdengo|Shadow Ball|p2b: Archaludon
+|-activate|p2b: Archaludon|move: Protect
+|move|p2a: Pelipper|Hurricane|p1a: Rillaboom
+|-supereffective|p1a: Rillaboom|1
+|-damage|p1a: Rillaboom|1/100
+|move|p1a: Rillaboom|Wood Hammer|p2a: Pelipper
+|-damage|p2a: Pelipper|0 fnt
+|faint|p2a: Pelipper
+|-damage|p1a: Rillaboom|0 fnt|[from] Recoil
+|faint|p1a: Rillaboom
+|
+|-weather|RainDance|[upkeep]
+|-heal|p1b: Gholdengo|67/100|[from] Grassy Terrain
+|-heal|p2b: Archaludon|57/197|[from] Grassy Terrain
+|-heal|p2b: Archaludon|69/197|[from] item: Leftovers
+|upkeep
+|
+|t:|1790805811
+|switch|p1a: Sylveon|Sylveon, L50, M|100/100
+|turn|5
+|inactive|Time left: 55 sec this turn | 330 sec total
+|-message|player forfeited.
+|
+|win|rival09
+|raw|rival09's rating: 1365 → <strong>1380</strong><br />(+15 for winning)
+|raw|player's rating: 1273 → <strong>1254</strong><br />(-19 for losing)

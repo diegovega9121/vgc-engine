@@ -1,0 +1,17 @@
+{
+  "totals": {"n": 5, "w": 3, "l": 2, "new": {"n": 1, "w": 1, "l": 0}},
+  "matches": [
+    {"win": true, "my_team": ["Archaludon", "Armarouge", "Female Indeedee", "Gardevoir", "Pelipper", "Scrafty"], "opp_team": ["Incineroar"]},
+    {"win": true, "my_team": ["Archaludon", "Armarouge", "Female Indeedee", "Gardevoir", "Pelipper", "Scrafty"], "opp_team": ["Incineroar"]},
+    {"win": false, "my_team": ["Archaludon", "Armarouge", "Female Indeedee", "Gardevoir", "Pelipper", "Scrafty"], "opp_team": ["Incineroar"]},
+    {"win": true, "my_team": ["Archaludon", "Armarouge", "Female Indeedee", "Gardevoir", "Pelipper", "Scrafty"], "opp_team": ["Gholdengo"]},
+    {"win": false, "my_team": ["Archaludon", "Armarouge", "Female Indeedee", "Gardevoir", "Pelipper", "Scrafty"], "opp_team": ["Gholdengo"]}
+  ],
+  "metrics": {"all": {
+    "by_day": {"2026-10-03": {"n": 5, "w": 3, "l": 2}},
+    "compositions": [{"key": "Archaludon·Armarouge·Female Indeedee·Gardevoir·Pelipper·Scrafty", "n": 5, "w": 3, "l": 2}],
+    "transformations": [{"key": "Gardevoir", "n": 3, "w": 2, "l": 1}],
+    "leads": [{"key": "Female Indeedee · Gardevoir", "n": 5, "w": 3, "l": 2}],
+    "bring": {"Gardevoir": {"entered": {"n": 5, "w": 3, "l": 2}}}
+  }}
+}
